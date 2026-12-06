@@ -1,7 +1,443 @@
 {
- "diperbarui": "2026-12-06T17:40:49.591748+00:00",
- "total": 204,
+ "diperbarui": "2026-12-06T23:58:20.361591+00:00",
+ "total": 192,
  "kategori": {
+  "ekonomi": [
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "BSU 2026 Dipangkas dari Rp900 Ribu Jadi Rp600 Ribu, Ini Alasannya",
+    "c": "Pemerintah memangkas Bantuan Subsidi Upah 2026 menjadi Rp600.000 per pekerja untuk periode November-Desember. Syarat penerima termasuk gaji maksimal Rp3,5 juta.",
+    "f": "https://awsimages.detik.net.id/visual/2026/11/12/wamenko-dradjad-h-wibowo-1794459721906_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/news/20261207062936-4-791538/bsu-2026-dipangkas-dari-rp900-ribu-jadi-rp600-ribu-ini-alasannya",
+    "t": 1796601336000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Transaksi Harian Naik 23,3% Selama Sepekan, Asing Borong 10 Saham Ini",
+    "c": "BEI mencatat peningkatan transaksi saham dan IHSG selama 30 Nov-4 Des 2026. Investor asing aktif beli saham perbankan.",
+    "f": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171100536_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/market/20261207060155-17-791535/transaksi-harian-naik-233-selama-sepekan-asing-borong-10-saham-ini",
+    "t": 1796601001000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Orbit Bumi Jadi Medan Perang, Amerika Bilang China Mulai Duluan",
+    "c": "Pentagon menuduh China menguji senjata baru di orbit rendah Bumi, menandakan ruang angkasa sebagai medan perang.",
+    "f": "https://awsimages.detik.net.id/visual/2021/11/17/pemandangan-bumi-dari-luar-angkasa-twitterinspiration4-2_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/tech/20261207010305-37-791530/orbit-bumi-jadi-medan-perang-amerika-bilang-china-mulai-duluan",
+    "t": 1796600400000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Potret Chaos di Ibu Kota, Perang Saudara Arab Makin Panas",
+    "c": "Ketegangan di Lebanon meningkat setelah aksi protes para pendukung Hizbullah terhadap pemerintah berlangsung selama empat hari berturut-turut.",
+    "f": "https://awsimages.detik.net.id/visual/2026/12/06/ketegangan-di-lebanon-meningkat-setelah-aksi-protes-para-pendukung-hizbullah-terhadap-pemerintah-berlangsung-selama-empat-hari-1796562741313_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/news/20261206201324-7-791510/potret-chaos-di-ibu-kota-perang-saudara-arab-makin-panas",
+    "t": 1796599800000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "15 Sentimen, 5 Hari Penuh Guncangan: Pemilihan Wapres - Keputusan Fed",
+    "c": "Rilis data cadangan devisa hingga keputusan The Fed akan menjadi penggerak pasar pekan ini",
+    "f": "https://awsimages.detik.net.id/visual/2026/12/02/menteri-pertanian-sekaligus-cawapres-amran-sulaiman-dan-menteri-koordinator-bidang-pemberdayaan-manusia-dan-kebudayaan-sekalig-1796204701508_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/research/20261205220538-128-791401/15-sentimen-5-hari-penuh-guncangan-pemilihan-wapres--keputusan-fed",
+    "t": 1796599506000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Akhir Tahun Ada 7 Perusahaan Antre IPO, 3 Calon Emiten Beraset Jumbo",
+    "c": "BEI mencatat 7 perusahaan siap IPO pada akhir 2026. Target IPO direvisi menjadi 15 perusahaan, dengan prospek 25 perusahaan pada 2027.",
+    "f": "https://awsimages.detik.net.id/visual/2019/08/08/b2852ebd-0b64-4632-9952-f9b07a5c2d30_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/market/20261207054816-17-791533/akhir-tahun-ada-7-perusahaan-antre-ipo-3-calon-emiten-beraset-jumbo",
+    "t": 1796599227000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Gen Z Incar Makan Gratis-Jam Kerja Fleksibel, Bukan Tunjangan Pensiun!",
+    "c": "Gen Z lebih memilih fasilitas kerja fleksibel dan makanan gratis dibandingkan tunjangan pensiun. Temukan bagaimana preferensi ini mengubah dunia kerja.",
+    "f": "https://awsimages.detik.net.id/visual/2023/11/22/potret-pekerja-jakarta-usai-putusan-kenaikan-ump-2024-cnbc-indonesiafaisal-rahman-13_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/lifestyle/20261206233442-33-791525/gen-z-incar-makan-gratis-jam-kerja-fleksibel-bukan-tunjangan-pensiun",
+    "t": 1796598900000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Bukan Iran, Jet Tempur F-16 AS Korban Salah Sasaran Pesawat Sendiri",
+    "c": "Militer AS ungkap insiden jet F-16 darurat di Selat Hormuz akibat kesalahan sasaran pesawat lain. Pilot dalam kondisi baik, penyelidikan masih berlangsung.",
+    "f": "https://awsimages.detik.net.id/visual/2026/11/18/awak-dek-penerbangan-menyaksikan-sebuah-jet-f-18-lepas-landas-dari-landasan-di-atas-kapal-induk-uss-theodore-roosevelt-saat-ka-1795003295892_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/news/20261207055819-4-791534/bukan-iran-jet-tempur-f-16-as-korban-salah-sasaran-pesawat-sendiri",
+    "t": 1796598194000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Arab Saudi Diserang! Drone Hantam Faisaliah Tower di Riyadh",
+    "c": "Serangan drone Houthi menghantam Faisaliah Tower di Riyadh, Arab Saudi, menyebabkan kerusakan terbatas. Ini adalah insiden kelima sejak November lalu.",
+    "f": "https://awsimages.detik.net.id/visual/2026/12/07/saudi-yemen-iran-us-israel-war-1796596362855_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/news/20261207052841-4-791532/arab-saudi-diserang-drone-hantam-faisaliah-tower-di-riyadh",
+    "t": 1796596430000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Potret Truk Terbakar di Terowongan, Mobil Lain Terjebak-26 Orang Tewas",
+    "c": "Polisi berjaga di luar terowongan setelah terjadi kecelakaan yang menewaskan 26 orang.",
+    "f": "https://awsimages.detik.net.id/visual/2026/12/06/polisi-berjaga-di-luar-terowongan-setelah-terjadi-kecelakaan-yang-menewaskan-26-orang-peristiwa-ini-terjadi-di-ruas-fuding-dar-1796518151933_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/news/20261206203424-7-791517/potret-truk-terbakar-di-terowongan-mobil-lain-terjebak-26-orang-tewas",
+    "t": 1796594400000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "Sekjen Partai Pendukung Prabowo Kumpul di Rumah Sugiono, Bahas Apa?",
+    "c": "Sekjen partai Koalisi Indonesia Maju bahas dampak hoaks terhadap keamanan di Papua. Pertemuan ini menyoroti perlunya peraturan untuk menangkal disinformasi.",
+    "f": "https://awsimages.detik.net.id/visual/2026/12/07/pertemuan-para-sekretaris-jenderal-partai-anggota-koalisi-indonesia-maju-di-kediaman-sekjen-dpp-partai-gerindra-sugiono-di-jak-1796576805406_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/news/20261207000323-4-791528/sekjen-partai-pendukung-prabowo-kumpul-di-rumah-sugiono-bahas-apa",
+    "t": 1796590800000
+   },
+   {
+    "k": "ekonomi",
+    "s": "CNBC Indonesia",
+    "j": "BUK Migas, Ekosistem Korporasi, dan Hakikat Penguasaan Negara",
+    "c": "RUU Migas yang baru diharapkan menjawab tantangan global dan lokal dalam pengelolaan sumber daya migas.",
+    "f": "https://awsimages.detik.net.id/visual/2020/04/09/f5b52d68-600b-4fcb-a3d1-8d08e29eb059_169.jpeg?w=1200&q=90",
+    "u": "https://www.cnbcindonesia.com/opini/20261206231438-14-791524/buk-migas-ekosistem-korporasi-dan-hakikat-penguasaan-negara",
+    "t": 1796574532000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Mau beli sepeda listrik bekas? Cek 10 hal ini sebelum transaksi",
+    "c": "Sepeda listrik menjadi salah satu pilihan kendaraan praktis untuk menunjang aktivitas sehari-hari. Selain tidak ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/03/31/sarana-bermain-untuk-mendukung-pp-tunas-2764401.jpg",
+    "u": "https://otomotif.antaranews.com/berita/5901603/mau-beli-sepeda-listrik-bekas-cek-10-hal-ini-sebelum-transaksi",
+    "t": 1796515558000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Mau beli motor listrik bekas? Periksa 8 hal ini sebelum deal",
+    "c": "Membeli motor listrik bekas bisa menjadi alternatif bagi masyarakat yang ingin memiliki kendaraan ramah lingkungan ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/11/13/Festival-kendaraan-listrik-di-Malang-131126-abs-3.jpg",
+    "u": "https://otomotif.antaranews.com/berita/5895775/mau-beli-motor-listrik-bekas-periksa-8-hal-ini-sebelum-deal",
+    "t": 1796277726000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Cara menggunakan gear sepeda dengan benar saat menghadapi tanjakan",
+    "c": "Menghadapi tanjakan menjadi salah satu tantangan bagi pesepeda, terutama bagi pemula. Selain membutuhkan tenaga lebih ...",
+    "f": "https://img.antaranews.com/cache/800x533/2020/09/22/WhatsApp-Image-2020-09-22-at-15.28.06.jpeg",
+    "u": "https://otomotif.antaranews.com/berita/5890263/cara-menggunakan-gear-sepeda-dengan-benar-saat-menghadapi-tanjakan",
+    "t": 1796107740000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Apa perbedaan sepeda road bike, mountain bike, dan gravel bike?",
+    "c": "Bersepeda menjadi salah satu aktivitas olahraga sekaligus hobi yang banyak diminati. Namun, sebelum membeli sepeda, ada ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/11/27/lomba-balap-sepeda-piala-gubernur-malut-jaring-atlet-potensial-2916223.jpg",
+    "u": "https://otomotif.antaranews.com/berita/5890215/apa-perbedaan-sepeda-road-bike-mountain-bike-dan-gravel-bike",
+    "t": 1796106801000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "OJK: Reformasi pasar modal komitmen jangka panjang untuk jaga \"trust\"",
+    "c": "Otoritas Jasa Keuangan (OJK) menyatakan reformasi pasar modal Indonesia tidak semata-mata untuk menjawab tuntutan ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/11/26/WhatsApp-Image-2026-11-26-at-13.46.57.jpg",
+    "u": "https://www.antaranews.com/berita/5879795/ojk-reformasi-pasar-modal-komitmen-jangka-panjang-untuk-jaga-trust",
+    "t": 1795677934000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "ATM tidak bisa digunakan padahal saldo ada? Ini 9 penyebabnya",
+    "c": "Kartu ATM yang tidak bisa digunakan meskipun saldo rekening masih tersedia sering kali membuat nasabah kebingungan. ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/11/06/pangsa-pasar-perbankan-syariah-meningkat-2900987.jpg",
+    "u": "https://www.antaranews.com/berita/5869211/atm-tidak-bisa-digunakan-padahal-saldo-ada-ini-9-penyebabnya",
+    "t": 1795236879000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Persaingan otomotif di RI makin ketat, Ford fokus pada segmen khusus",
+    "c": "Di tengah persaingan pasar otomotif Indonesia yang semakin ketat seiring bertambahnya merek kendaraan baru, terutama ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/11/18/IMG_5048.JPG.jpeg",
+    "u": "https://otomotif.antaranews.com/berita/5862387/persaingan-otomotif-di-ri-makin-ketat-ford-fokus-pada-segmen-khusus",
+    "t": 1794991257000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Cara mencairkan BSU Rp900 ribu lewat rekening bank",
+    "c": "Bantuan Subsidi Upah (BSU) menjadi salah satu bantuan pemerintah yang banyak dicari pekerja untuk membantu memenuhi ...",
+    "f": "https://img.antaranews.com/cache/800x533/2025/08/04/BRI.jpg",
+    "u": "https://www.antaranews.com/berita/5855203/cara-mencairkan-bsu-rp900-ribu-lewat-rekening-bank",
+    "t": 1794714659000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Cek BSU 2026 pakai NIK KTP, apakah status penerima sudah dibuka?",
+    "c": "Pemerintah kembali menyalurkan Bantuan Subsidi Upah (BSU) 2026 untuk membantu pekerja dan buruh memenuhi kebutuhan ...",
+    "f": "https://img.antaranews.com/cache/800x533/2025/08/05/IMG_20250805_215045.jpg",
+    "u": "https://www.antaranews.com/berita/5855051/cek-bsu-2026-pakai-nik-ktp-apakah-status-penerima-sudah-dibuka",
+    "t": 1794710076000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Penyebab rem motor berbunyi saat digunakan dan cara mengatasinya",
+    "c": "Rem merupakan salah satu komponen penting pada sepeda motor karena berfungsi memperlambat laju kendaraan hingga ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/03/06/jasa-servis-motor-jelang-mudik-lebaran-2745715.jpg",
+    "u": "https://otomotif.antaranews.com/berita/5853855/penyebab-rem-motor-berbunyi-saat-digunakan-dan-cara-mengatasinya",
+    "t": 1794641056000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "9 cara merawat aki motor agar tidak cepat soak",
+    "c": "Aki merupakan salah satu komponen penting pada sepeda motor karena berfungsi menyimpan dan menyuplai energi listrik ...",
+    "f": "https://img.antaranews.com/cache/800x533/2020/05/11/AHM_AkiMotor.02.jpg",
+    "u": "https://otomotif.antaranews.com/berita/5853847/9-cara-merawat-aki-motor-agar-tidak-cepat-soak",
+    "t": 1794640904000
+   },
+   {
+    "k": "ekonomi",
+    "s": "Antara",
+    "j": "Ban mobil kurang angin? Kenali 7 gejala ini sebelum terlambat",
+    "c": "Tekanan angin ban menjadi salah satu hal penting yang perlu diperhatikan pemilik mobil. Meski terlihat sepele, ban yang ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/03/06/penerapan-digital-traffic-counting-saat-arus-mudik-lebaran-2745515.jpg",
+    "u": "https://otomotif.antaranews.com/berita/5850739/ban-mobil-kurang-angin-kenali-7-gejala-ini-sebelum-terlambat",
+    "t": 1794530650000
+   }
+  ],
+  "daerah": [
+   {
+    "k": "daerah",
+    "s": "ANTARA News Banten",
+    "j": "Polda Banten fokus pengamanan tiga pelabuhan selama Nataru",
+    "c": "Polda Banten fokus pengamanan tiga pelabuhan selama Nataru ANTARA News Banten",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRVZpN2ZVRWY2Q0V6ODJXdk5jaXlGUkRTeHBMZnVKd1BfYW9FWkZHQTNPdnlsc2tVa2dqX0ZGX0JlNnNuTkp5RERvZ25Db1lQUTZfZllZRXN2RUkzOS1vRWNZd3hWZl9HUVVyS0RHXzJ0a3g0eEV4b0JmUVR6MWozTEg0UEtCSDlIMXk4UWRqQ3ppY2RYTmJMcm85aFFCeWZHeHFvVtIBqgFBVV95cUxNVUxUNGc3NXl0WW0wWWllVUFVbGplTVgxRGlnU0xQQVk3VWVZaU80R09IQnZjejhBdzlRbTZ4dlphWVdyLWZtS01oVjA5eFNxT0c3TnJWcVFTa2k1SFdLdkg2OEJPdEh4V0xwUDc4allKT1F3d1M3c3EtM2JtazdSTkNUS01oeXk2Y052cFVnVXFCeGJFTS03MEU0MDI1Q2I2aWVteHFhTnNqdw?oc=5",
+    "t": 1796596898000
+   },
+   {
+    "k": "daerah",
+    "s": "Berita Cilegon",
+    "j": "Wakil Wali Kota Fajar Lepas Kontingen Jumbara PMR Kota Cilegon ke Tingkat Provinsi Banten",
+    "c": "Wakil Wali Kota Fajar Lepas Kontingen Jumbara PMR Kota Cilegon ke Tingkat Provinsi Banten Berita Cilegon",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZGtZOHk1cDhPUzhrRGRrUWNOMGdJY1EyNk92MDVqRDRad2RFcFhhMVF2UTBGNlN0OTUtaXNYNHlTSnd6QUFSWkMxeTlwVmkwcFhYVS0yZy1uTGRrNjFrQjZESEluc2NPXy1vNVgyUm5zTlU5TnZGd0lqWURqb1FTOVo3ZHU4NHFrV1NfNWlDQlpFRXVxcnppNzNzRkh4enR3M09Bb2dmRE45dVl5d0hiTUU5aUFSeHQ0YURQZndCQjRWTGtjZExaS0lDSlNRZXNCSjJlYURicW0?oc=5",
+    "t": 1796579486000
+   },
+   {
+    "k": "daerah",
+    "s": "Pemerintah Provinsi Banten",
+    "j": "Pemprov Banten Salurkan 269 Alsintan Senilai Lebih dari Rp10 Miliar untuk Petani | Banten Sepekan",
+    "c": "Pemprov Banten Salurkan 269 Alsintan Senilai Lebih dari Rp10 Miliar untuk Petani | Banten Sepekan Pemerintah Provinsi Banten",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXZlZjFLc0FjdWstNHVxS3V0LWE5M0tlQ0VBUmdCU1FCekFZVzAzdXp4OXR3NDNfc2NqdDRqakhzUWxoYU1fZ21fWjdqUi1FQ0xUYW5UTjBqMWtHNFJ3cjNrdGc2N0V5TVI0U2ttRnFlUGVLenhoNlJQRnczVEJWR0FyckwzTUFSbWdqMlEtZF9zd0lTMzlQMVUxUG1pWl9zYlAtTzIwZjhwZElSVkptUmhvdEZuSXZtckp5dWVIeW0wQkll?oc=5",
+    "t": 1796579292000
+   },
+   {
+    "k": "daerah",
+    "s": "Berita Cilegon",
+    "j": "Hadiri Apel Akbar Satlinmas di Provinsi Banten, Wali Kota Cilegon Robinsar Berpesan Linmas Aktif Lindungi Masyarakat :: Berita Cilegon",
+    "c": "Hadiri Apel Akbar Satlinmas di Provinsi Banten, Wali Kota Cilegon Robinsar Berpesan Linmas Aktif Lindungi Masyarakat :: Berita Cilegon Berita Cilegon",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUm0xVXFqNFFqNjM3cTlXamhCQVpiNXZBbHNrZER1eXNha204d3Q2YW9qamxGTFRGaFNKMFppY3gyNnRCaXdEOHk2NHJRUzVGNFlSOG9YZlJndno4X3FiTnMtMmJXbjJJMlJET2ZKc3laSGRqMXJFWURjUkJFci1Jei1oU2U1UDFqVjZnbkxObmJGeWNVY2c0SkhocThPZWV4aGZFU0tLOHFJY0JUNnE0OHI2Rk8xTkQ5TDBGczFjR29jdzI2NGdOVVIybVhlSjZINHlKa1ZBYm5wdXhKendjXzBJVGtCeklvcmZPLVR5QVd6NEtPRnRld2dOZk8?oc=5",
+    "t": 1796577160000
+   },
+   {
+    "k": "daerah",
+    "s": "ANTARA News Banten",
+    "j": "Dua jembatan perintis Garuda dibangun untuk buka akses warga Serang",
+    "c": "Dua jembatan perintis Garuda dibangun untuk buka akses warga Serang ANTARA News Banten",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamUtUFEwc2JxU3VkNl9QbE8wV0N6YVUySTlBQmNuTEpQVjJHbVJZZlowQWtEdjBhempvM2RjeUhQWWVTd0p3aU5pTnNRNkZUcG4xQnRIRWV0eWpYM0RGMW5TbXZ6VHByVTBuWWh4VkUzR05CNG5ldk44ZXRJRWNhd0JvQVVlTm9TaUJiOUV1bUJVS1kyanhYMlJPQm9KbUUyVG5JSFk2RTNOU0d2VWE3ONIBtgFBVV95cUxPOWNPMV95YV9ya3B2MTR5bGo2YUtwTDZQaWQ4cmc2VG1IWHNFeFRabU81cUxnX2RaRlpkMmMtXzJuajRSSHFTdEh3UDRYQUtKWjdNd2lqbllJb0I5YXY1bzR5WFhNVjI4Wl92Q0N5ZUJEZ2lTbWZ3TG5vcDZkdE5kcG1kQmNJUlhyNmxyOTNnYjN4VEp6WkxPZ3IxNm55SGZEcll4ZUM2NHJwcXY2U01LczNDdy1jZw?oc=5",
+    "t": 1796567692000
+   },
+   {
+    "k": "daerah",
+    "s": "Tribunlampung.co.id",
+    "j": "Alasan Warga 7 Kampung di Lampung Tengah Pasang Portal di Ruas Bandarsari–Payungrejo",
+    "c": "Alasan Warga 7 Kampung di Lampung Tengah Pasang Portal di Ruas Bandarsari–Payungrejo Tribunlampung.co.id",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2kwNm5adWNYeGo2b1BRRXhoY1h0dlFodEhUb3lORXBjOVNFR014aEN5a2N2eUI3d013aTVNbmdic1VGZk45cGk2eG5oUVFsRVpQMnh0VHFyZ1h0RVUxWVFzWVhLaWpjRDdqTDA2YmFwcFFPWFJPcTk1OXljUjdubG81ZkF5LS1nV2dRQ0Raa2ZsWWJaUmRFaS1uX214LXpLVzBfQUdVeThhWHlUaXpSUWZpNDYzWDUwUmpESFJzYTJfWVdMV0xPVTI4dw?oc=5",
+    "t": 1796563473000
+   },
+   {
+    "k": "daerah",
+    "s": "Pemerintah Provinsi Banten",
+    "j": "Pemprov Banten Fasilitasi Kepulangan Warga Serang yang Terjebak Kerusuhan di Papua",
+    "c": "Pemprov Banten Fasilitasi Kepulangan Warga Serang yang Terjebak Kerusuhan di Papua Pemerintah Provinsi Banten",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnFQSUEwVG5ucVVYaGtSOXJXdEQ2YVlmVVUxN2dKbTJVUGlhZGdXOUZIMXI1YV9QYnpXWWdBYTl6c2VaYXZ1c0FnTzl1ZDh6d1RDUG9sUXBkZGs5UG9MSExiaVFEV01HZndhOXVWTjhLOVdOLW9HLUhkM1ljTzY2eVVxaFhtbGd6TXpEbkpLOUpyaVFGcjJlQjFMaVlFTXEyTFgtVk45angxT2laUktSTnZfWFE?oc=5",
+    "t": 1796558780000
+   },
+   {
+    "k": "daerah",
+    "s": "Warta Tangerang",
+    "j": "Pemprov Banten Fasilitasi Kepulangan 25 Warga Serang yang Terjebak Kerusuhan Papua",
+    "c": "Pemprov Banten Fasilitasi Kepulangan 25 Warga Serang yang Terjebak Kerusuhan Papua Warta Tangerang",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2FjMDFfVkdXTjZDU2V1UF91UUxSVWgxQVRDSVdNckR0VDIzQWRVbldrU2Y1bHoyV3UtalNycWUyT3V1SzA3U2JZN3hTeWQyUFQ1Um50bUdfa09OM1ZsVk9qLWExa2RlT0Q0dENjczlQTFpOTGlpUFlZZUIyVjdRS2hWUFRlYzdSRGttcXk1UXBZRnJoWjEwQUtXbEpnekRabWxheUFYc1F2MldRQ2Jz?oc=5",
+    "t": 1796558222000
+   },
+   {
+    "k": "daerah",
+    "s": "Radar Lampung",
+    "j": "415 Kebakaran Kepung Bandar Lampung hingga Awal Desember, Bakar Sampah Paling Bikin Waswas - radarlampung.disway.id",
+    "c": "415 Kebakaran Kepung Bandar Lampung hingga Awal Desember, Bakar Sampah Paling Bikin Waswas - radarlampung.disway.id Radar Lampung",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXNpbjB0RDNmRHZfSUlkSUc4WVhaM0tqdjJsSHppR3M4TjVLYXphYWg4M0RSbWh2TWk1UHZkS0JmVDNzOEd5aVpBLXEyMmQ4LWVvejFuanB1clFaVTk5Sm5VYzY5WGRZSUZVVXEzUXdVY216S1A0T3BFMFRybVhhTnlfcFRoTi01SG8zN0lkSnBFcmxfVHJwMG1nYmxvZURhY0I0WUptNWw4NmRUV0F0ZHpwTHV1cTJRdDNvcG5OMUMzbnJObWZnWGJJcmRJNi1UbWl3MHVhVEdaQVdWWFBQeNIBywFBVV95cUxNX2hpLTBwRkN1RHdKVTAyeXU3SDhSZFdUdTRBUThvRVpNci1YY0xxNzhOQVZpbktaMll1akxucUZBZTJZSExENkZ1RW1icXdwR0M0SU9BY3Ntc2txREZjcnJCejF3ZWpqMmJfeExZWkQyVkRmUUduM0U1WExTSERpS3Q3eVc1OWpUX2F1dmZsVUdVdEJpcVhmSWxRcDVlSFBkNi10VGVlZTJNR3YyWTNkeHIzTFgtLVk4U3Y0Vmx6Y2Q1eTk4R2VtQUtINA?oc=5",
+    "t": 1796556840000
+   },
+   {
+    "k": "daerah",
+    "s": "Radar Lampung",
+    "j": "Bandar Lampung Raih Kota Sangat Inovatif di IGA 2026, Eva Dwiana: Layanan Harus Bermanfaat bagi Warga - radarlampung.disway.id",
+    "c": "Bandar Lampung Raih Kota Sangat Inovatif di IGA 2026, Eva Dwiana: Layanan Harus Bermanfaat bagi Warga - radarlampung.disway.id Radar Lampung",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRXZmOG1tVmR1TUs1aUZKMFN1M2NIbWc0R3VNNFhJR3hEQXBGYURKTnhHMVh4UFFkUFdiMnJLOVVmY1d6eHRKd0MyTEJvM3lyblg0NWpDZUtFLXNOal9tZ2ZYMEVZU2tLQ2k5SDE3ZUxYOWRQeFR1RE1Gem80dDZtTWViZ1RXRjVwSk1NcXNSQWZ1VGhULUp5YU81ejNCTTdqZGtSSzZYNnNjM0tzUzBSWmxlZFV4YTZvN093amdHWFJDX3EyYU9LSGVraWdIdV9GMElvTlFMRkpwN29iMDVmUHNPQW9FREE4UzZadEN30gHYAUFVX3lxTE80bnVaTlZsN0lkb1FYeU9TMDkya1pucktpZUZid25IT1pFa3R1N1NpRzQ3NUpYZEYtWFlLeHBlNlZGbEpuT1h3VE12ZVltX19DZHd6WUhFX2Ric2t1RVJncHFkQW52TjR0V29QUEEwTzZrUjR3RVlOZTl0aUQ1b2dfTGFWVDJQME5aTzFEUkVQdFdxLThTWEtZX1VjODIwSFJSY0tKQ3hxUDlFYkZ6UzA2amw3eUxYVWZWdDJfaUFLRVM0ZmJMeThVUWhjeEdiZGM5VnpkUHhPdQ?oc=5",
+    "t": 1796556780000
+   },
+   {
+    "k": "daerah",
+    "s": "detikcom",
+    "j": "Viral Akun Kemenag di Lampung Unggah Foto Artis Porno, Pegawai Diperiksa",
+    "c": "Viral Akun Kemenag di Lampung Unggah Foto Artis Porno, Pegawai Diperiksa detikcom",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd29OYURMTDJ5MVNVMml5VmJUNi1ndWJjY0pxNVdpUWRWMWNaLTVKdWx4dGtnWXRrTjNvZXVraEZMNlNPM1g1UXhvaF84di1BdnlwVlgzWFFDSFp2VG11Vzd3ZUZQelp6Tk85N0wzOTM2MjVCRmtpYmxPNkV2MVVTYkl3RVlkQktPUzhTMHVZX0dNZ3ZPSnd5NWRyYWhwM0RYeWFRRlpveUx6cFRRdnVCYVdRUDFMY1nSAbwBQVVfeXFMTzlMSzBzSmxCREJKVUNFcXlwSzk4aTdka3BaRzlPb1VMeWlBRnQtZ2J1SXd1S1BpSmxhc1NzVHFrSThpVTliN3o4R3NSdGc3MUVpSUJFQ0w3anlvY2I3VDdnNllnQWFreGl4cl9KeUY5VzRxbW10akNrZVhMSndPTDZfWGpwd0FXMjlsSUFnU3Q2UC1jUjBwZ1k3OGxDYnpaX21XU3g5SS00T0g1UEF6VnRHeWJibTBsd00ybXQ?oc=5",
+    "t": 1796553048000
+   },
+   {
+    "k": "daerah",
+    "s": "Pemerintah Provinsi Banten",
+    "j": "25 Tahun Menanti, Jembatan Piano di Kabupaten Serang Akhirnya Dibangun | Teaser Banten Sepekan",
+    "c": "25 Tahun Menanti, Jembatan Piano di Kabupaten Serang Akhirnya Dibangun | Teaser Banten Sepekan Pemerintah Provinsi Banten",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONTFDTFNha2YyMGFySE0tUTNNR3FuQzAxbElXTDFVMllVS2cwUGFJOGJPRGx0RTRXUzQtRnlCZl91TXFoN2o5UlJQaEttUElrY0JkTWlBdHYtT0l6SkVRazNWel8tQzdCZlpERXhHX2t6bkVVaEtqR0w0NDVrcVhUM2I5ZlBHUVZFZUxlaFJ2Sm1wdGd4OUZkakxuZHhVWk9hYk1LQkl6YXNTblJoZ2QxOTRRQnZUYXlfUUVEN19kVXJpUE1fZUlzLV9YRUs?oc=5",
+    "t": 1796552978000
+   },
+   {
+    "k": "daerah",
+    "s": "Polri",
+    "j": "Polres Lampung Utara Gelar Minggu Kasih di Gereja Katolik Kabar Gembira, Sosialisasikan Layanan 110",
+    "c": "Polres Lampung Utara Gelar Minggu Kasih di Gereja Katolik Kabar Gembira, Sosialisasikan Layanan 110 Polri",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOVW00M2kxTG9OaE5pcVhsanZSSFVobWlmRnpBV2d5ZXcyZXZBbnhJSjA2eDdFVFhYbXlERktaV3Fwb3NiMjNMU2swUjZnSEJnQmFmOUFBU3E3VDFfVF9Db1Z0eHZsQVN0VmY2X2NiRjdoQTNjeFZfUkhRYUc5bUhoRWtNejJzNmpsNy1zV0RQQ3Rfa201eXFXekZCMGJRdmFHaEJpWFN1ZEVWVUtuZ212V1k4ZDE4OFo1bDBKSnhfTXVHUW10dnY0d1BVN2lwM2Fvb0U5ckhGRlpULWVicEVkSkdBYy1LbW1tWVl3bGItZURGajZTMG02azRCdw?oc=5",
+    "t": 1796532732000
+   },
+   {
+    "k": "daerah",
+    "s": "Tribratanews",
+    "j": "Ditlantas Polda Banten Berikan Masker Kepada Warga di Kota Serang",
+    "c": "Ditlantas Polda Banten Berikan Masker Kepada Warga di Kota Serang Tribratanews",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVhYbnhwcnFXTGJBVnU1aXJhaENSZThKN2N2cmtmdkZnR3lxdXBESnBpTkgwWUZBTVdja0RudEVsSVhqN0FpMDdGZUVGTHBscnRBMC1NVEJLVFB5LXN5Rmd1anZGTDFUcVlYTG9LR19YNUc4NWhJZGFRREkyZmZfMXBjYXR3UFo2NTV5LVpJUHJPZ3Y3QzZsYUFwdTU5S0VidVJpMFBRem5pZw?oc=5",
+    "t": 1796512876000
+   },
+   {
+    "k": "daerah",
+    "s": "ANTARA News Lampung",
+    "j": "Bandar Lampung raih penghargaan kota sangat inovatif di IGA 2026",
+    "c": "Bandar Lampung raih penghargaan kota sangat inovatif di IGA 2026 ANTARA News Lampung",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODVFbTNaV2NNVC1FdTNia2xCX0VxdzYzc2FEZGdPQlBsc0FZbGdhZmxkbEZHc0JfVjA0WER5aWtXd3E3dU5PN05WTmtDeWkyWlA4eW82R2FybDdjRDYyTE11R2w3ZWd4dXJIUEhRdFM1V0NVczFLa2VUNnBfSmdwNVo5X0tnMS1CRTE4Ym5aTXBtNUl3X2Y0ajFiQ3Q1VVcxek1EUnpucDYzN0tPVkE?oc=5",
+    "t": 1796484963000
+   },
+   {
+    "k": "daerah",
+    "s": "Tribrata News Banten",
+    "j": "Kapolres Serang Polda Banten Pererat Silaturahmi dengan Tokoh Agama, Kunjungi Dua Pondok Pesantren di Kabupaten Serang",
+    "c": "Kapolres Serang Polda Banten Pererat Silaturahmi dengan Tokoh Agama, Kunjungi Dua Pondok Pesantren di Kabupaten Serang Tribrata News Banten",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcW11QUkxTnlZR2ZfdUJvNDRzclIwRml6VTlJaGlJY1V5SVFSMFhNc2Y0NXF2cng0ZVY5YXJZV19UUllTc0IzS2ZCREU2UkxwM192NDBZcFAxT0NrbXViQjZhSzhmQ2dZMTVKcXZMQlRZLTBIWjZLY253cmFoU1J4UktONVhKMWxOVXNGT05ocmEwcTVPS0hCdEtrZzY4VVJyMU1MelZNZTVKS2xCVU9hVmZvSnVKeWs4aTJiRnRHZUpmSDh6X0JqbVhXNWZya1ZrWnRvRDhaQzRROXpVUFp5dnc4eTlpbm83RldqdHNSdw?oc=5",
+    "t": 1796466144000
+   },
+   {
+    "k": "daerah",
+    "s": "kumparan",
+    "j": "Poster di Akun Medsos Kemenag Pesisir Barat Lampung Tampilkan Sosok Diduga Pemeran Film Dewasa - kumparan.com",
+    "c": "Poster di Akun Medsos Kemenag Pesisir Barat Lampung Tampilkan Sosok Diduga Pemeran Film Dewasa - kumparan.com kumparan",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTVV6cFZZbE5lWW9WZ2F1aDN2NVFoU0ZZZVdneHptVlNEX0pvYWQybmVJLXZGejFOdEJDbmMzNVdTT1h1Y3NfbHlONmhZSnVJTUQ0OGtzblBKbU1zWDNHai1aNkR4d0VrQl82bUUwajQ2dW9sUUZINkZ0NVNyZE41bGZ0M21ZdnBiMFhCNEU4WHlXREN0OHpUWTN3b3J2R3IxWVRaaHpSemU1X3VvRFd4Tlg2NHJ0bEZLbmdwUTlGRXgyTDdRc0FCQ0J3bkQ4clRPMUxrZjBZWdIB3wFBVV95cUxQYk91cDJQalp5WmFhX1dtbThxNTlpd0pkbXJ4QXg2UkpkYnl1ZW1uZVFEN3AyUHNLLW0xUXpoWjkzY3U5aXVzNmNPbWNjVlJRVWdSSDhUTlJZcFFkOTk0MzNweThSeEJqemdVRDRnNE1RV2pReFllSENjakZoQ05FSTVqTFlZLTFFUXZaRWloeWdOS1lvSWV4Qy1lRkRiTFpYdmVXVjdjTnVqTkxrQW9GVzZ4eUcwdmprcmptYk00S2hkS0c0OEg2ZUw4MEJwa3ZFaG96d2pubmJwZm54MHNr?oc=5",
+    "t": 1796452920000
+   },
+   {
+    "k": "daerah",
+    "s": "Kementerian Agama Republik Indonesia",
+    "j": "Kanwil Kemenag Lampung Tindak Lanjuti Unggahan Konten HAB Ke-81 Kemenag Pesisir Barat",
+    "c": "Kanwil Kemenag Lampung Tindak Lanjuti Unggahan Konten HAB Ke-81 Kemenag Pesisir Barat Kementerian Agama Republik Indonesia",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNakVOSHNjWkxNVFlTcHpwSFVVbmd2VG5JOE5hdmk1QkFnOU9aNEFBSUIwcGpidmlGdURxUFU5ODFPVUV3OFZ3SnJValoxTkxSdE1jQnVLUDVLZTJwcEJmMDNmLWZ0eWJva0ZiLXRrLUNhZU5uU3lwek1ZcmlmZ2oyMkFJc2cyVmhKNTJmbWdpRTVoZnYtX3l0d0RfUHI3NEpGbFktbENuZFh4cExzTUpwd1RfWjdITWhFd0hSNVY1NA?oc=5",
+    "t": 1796446809000
+   },
+   {
+    "k": "daerah",
+    "s": "Trust Media",
+    "j": "Gabpeknas Desak Pemkab Lampung Tengah Bertanggung Jawab atas Polemik Jalan Bandarsari–Payungrejo",
+    "c": "Gabpeknas Desak Pemkab Lampung Tengah Bertanggung Jawab atas Polemik Jalan Bandarsari–Payungrejo Trust Media",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaEtIcGg5eXlXS3pxdm1vbWZYekhDY1M1OUktUHFxeHEtN2hPdm5KakJ1R0I4VW80aVEtU0dTZGxOV003MDRmT1NIUkxxVlBQX180dXY0bzczRkpmVFpIWDBtaEUxZ0ZTMGRtbkZUU1FnalBYRVluai0zZTEwZVY0RmRUZjIwM1JBWjNFQ3A0ZmZOS2JnLWFiV1lQTW1xaE1wOUowOEZTQTgtMmNkSmlrOU9QLTdUTXpOV2ln?oc=5",
+    "t": 1796445320000
+   },
+   {
+    "k": "daerah",
+    "s": "Lamsel",
+    "j": "Empat Tahun Berturut-turut, Lampung Selatan Pertahankan Predikat Kabupaten Sangat Inovatif",
+    "c": "Empat Tahun Berturut-turut, Lampung Selatan Pertahankan Predikat Kabupaten Sangat Inovatif Lamsel",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRktJVjU2ZTF3Mm5Vcnc1VW5Qc1BuV2lyY0xtdGMwNE9uWXRac1dnZjBQM0VSNk5aY29OWjJlVElfQjN4d0NXMktOTnljRHRBS2U2Y1lmY3BTZW9IMy1xT1pzZ1c0X1BjM3F1dzhROGE5azFMNzhmWEh0eWxXNDFzdVhuZUJTZW4wMTBRdkxvakhHd3V4a2c1R19ENUlqa2h0Wi1NcVE3REhmWHlTTDhjQUphelR6OEF0aEdlNDQybExEXzZVSjVVZlBQb3o3d1Y4OWc?oc=5",
+    "t": 1796438979000
+   },
+   {
+    "k": "daerah",
+    "s": "PPID Kota Serang",
+    "j": "Tinjau Betonisasi Jalan di Kampung Ujung Tebu Cikampak, Wali Kota Serang Apresiasi Dukungan Pemprov Banten",
+    "c": "Tinjau Betonisasi Jalan di Kampung Ujung Tebu Cikampak, Wali Kota Serang Apresiasi Dukungan Pemprov Banten PPID Kota Serang",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa0xPOHZ2ZEVwdWdzZlFBcVFyaVFXa0ZJRE9PVHBaSnlobVZRQlRDa0owTHNPM3lrdXdEOUc1RmJLZk5aRHBoYmR0ZlkzenppSGRxSkE1WjJUQW9GVzY4eF9XX2FuSW1XeUwzRGk5QWVKUFF6WG5EWEFyZG12Z0s5M2RsRURKZWpsSkc5OFhIaEhzaFZXSGlVbWVaaHc2QjM1UnQtZm5kYW1BWVVRWUduVDl1OENFVGhRX1dyRm1YRFFXbG4tQnNrcGZKd1h3V3BOd1dnN25LUTBZUlVQZ0ww?oc=5",
+    "t": 1796434985000
+   },
+   {
+    "k": "daerah",
+    "s": "Kompas.com",
+    "j": "35 Tahun Menanti Jalan Diperbaiki, Warga Lampung Tengah Portal Ruas Bandar Sari-Payung Rejo",
+    "c": "35 Tahun Menanti Jalan Diperbaiki, Warga Lampung Tengah Portal Ruas Bandar Sari-Payung Rejo Kompas.com",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeFgyTU1PbDVTdTBmQWROaDh0Y0hYendETi13U2kwTnFfVW5Dd3dSRVcwSFFyVTR5WU5Ccl9scjlLYW5LM0IyVlJtZWZoUzZJMG1iTDhkUDhzQTdYVVBFLVN2MkJFSF91ZllwOW1CV2RSMXlRaFNVaHpXUmZwZDFaLTVDUmozTzZmNkRNX1hfd25sT3lTam1pUWhPaDNGdGRpNVFaZHVfYUd4RTNCSjlrZEFDaUwwQXBkcHdrNklMMGNUbXUyUUI1bjZONG52cDJad1E?oc=5",
+    "t": 1796381460000
+   },
+   {
+    "k": "daerah",
+    "s": "Persija.id",
+    "j": "PREVIEW BHAYANGKARA LAMPUNG FC VS PERSIJA: LANJUTKAN KEMENANGAN DI PALEMBANG",
+    "c": "PREVIEW BHAYANGKARA LAMPUNG FC VS PERSIJA: LANJUTKAN KEMENANGAN DI PALEMBANG Persija.id",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVFJLMjZKaWp0WVVRV18wY1RWSjRMaEtYU0JBU0VkekJsV2p0SU93cjI1Nm0yRjJuNjdWeHg5bVdUQndjVlQtUlVHaG5pSWN6TGhoSWo3VVZjM3IzSWxlU3ozZGwtSEZ5U01Kb3dwWmVHUC1VdGxsbUQxOUJkd1RNSU5waXhOV2NuejMtNWpxNmRNTno5a25SQ3ZVT2V4S05QYUNzbjd0VDZKMGtkc2c?oc=5",
+    "t": 1796312697000
+   },
+   {
+    "k": "daerah",
+    "s": "PPID Kota Serang",
+    "j": "Pemkot Serang dan Pemprov Banten Percepat Revitalisasi Drainase Jalan Lontar-Kepandean, Antisipasi Genangan Saat Musim Hujanv",
+    "c": "Pemkot Serang dan Pemprov Banten Percepat Revitalisasi Drainase Jalan Lontar-Kepandean, Antisipasi Genangan Saat Musim Hujanv PPID Kota Serang",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONXlla3Zrc09lWWdzclR1dDRGNlg0RDZCTHVtOUM0bzNIaWJkbWx5RWE3QVlISTY1WU9BbmVLU05kTGVLMW1QelJ4U2p6RzBPb0ZxRlU5LUo1TFMtTmlJU3VaanE3QklpTjVmdHQxeTBWd2E1T0VHaDhCUy1ldFNPOGxhdFhQNUxRdUVIQlpZRGhBN2diNjFubm1NM3dXX2NFS2xnTHRZMEhSb19ySHNjT19ZZVJWZ1dhTWZPVlFJYlQ2MEU0LXRHN2NLOGF6c1Z3TTB6ckxuaDRhcmlzV3gzLURtX25WbEZ6MGtORVNJTEVjUjZ4ZGxXUw?oc=5",
+    "t": 1796185277000
+   }
+  ],
   "bola": [
    {
     "k": "bola",
@@ -27,8 +463,17 @@
     "j": "Link Live Streaming Tottenham Vs Arsenal di Liga Inggris Malam Ini",
     "c": "Link Live Streaming Tottenham Vs Arsenal di Liga Inggris Malam Ini Kompas.com",
     "f": "",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNEdKS29iYldyWmtxcWMyTlRmei1IeU0tZXZhWVh4ZmNCaE9fY3VOb09aNHVWQ3hRZnp6OHpCaWtxdEpmQTZwV2xrT1BMdjVQeXE0M1Q0SEJDSTRQbTFqRzNLRXFoR1BhaG9rS01LdUlvN05MZGZHcWxYanVMUVNlb296bkRkalV1cnEwWXhSN0Y0azEwVzRjdUszUlBJeGNCRDB1eDk0ZG9oaHpCRDJhdWswdlpRQQ?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMkp2ekNMVU8zUHNPd3d3c0l2dTJqc08tWmp0M2ZYVFRRamNoMW9Rd2Y3eGZ4YzdhTnhjdTJKcXQ2Z3I5RlVhWHZnVG1VZlpPWk1MQzlUYXlEbnhUTG44SERzRFljaTRTWWRfTW56X1ZybmtHSkZ0V194UlpBSG5HUTdDdzRSZHF0UFZld0tCMk1HNmxWN2xhS09mQmdFMmtCbDZBd194X2VZekpoTGpYcnRCUEVJeVdqYmJfeDR6c3RfX2RMU0RxbXlfemVRcnAwQkRNcQ?oc=5",
     "t": 1796551200000
+   },
+   {
+    "k": "bola",
+    "s": "Yoursay.id",
+    "j": "Pelatih Timnas Bulgaria Ajukan Latih Timnas Indonesia U-23, PSSI Berminat?",
+    "c": "Pelatih Timnas Bulgaria Ajukan Latih Timnas Indonesia U-23, PSSI Berminat? Yoursay.id",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeHMzSEY2bXJEdEFuaEttY091VDZpdnpSSmZxYlJKUHNKRXdjZUxGczhDbHVTeDJjUlZLZ29xNGF5X2hBN2I2VmttM0wxcDJlaFBUaU5KSFJEZHNBY0x2Y1Z5V0ZiVEVBVWVrT01ia3ZlcUNRaHI3WkJuUFdYX2NUbWtzUUc0TDE3ZklQRzVEMngxSTdSeWlLXy1jTGs0dkFyeUpDV3F1WEF6Ui1qNHlvNFduQ19xYzNLZzlETXVn0gHDAUFVX3lxTE0wZjNhdG16OEVOYjVUZGFjX0JSMVlKR09jSVNkbTRhSy1WQVRfajlEWHcwN29rVmpGa01EWndKUFkwRzRkUGRLc0hlNFdqdEx5YVVtbm1zTmIwOFJmTFQ3YW5rNHdTdUI5cjh1QVBFUHU3X285aDlnYjhxVWtWMzMyWkh0MnpCallEbU5Ud1NNRGVPU1VXa3NFN2FGYTR1T2RhRmVsVmkzdGRIUDFIb21VTzRTcFNBY3RXdTBOMzJ6MVZVZw?oc=5",
+    "t": 1796541300000
    },
    {
     "k": "bola",
@@ -37,15 +482,6 @@
     "c": "Kabar Baik bagi Timnas Indonesia! Maarten Paes Dirumorkan Masuk Radar Manchester United - karawangbekasi.disway.id karawang bekasi disway",
     "f": "",
     "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcHdvejhHZmtYRng3aEIzS1FWWEVwYnFHeU1PaFNDNDY3SzdFcVpYNWZleVM2cEtwVi1GLTdzREFpWGRfZkhPN1NjZWlfU2RoY3ZDa0pRdkR4d280bkZCd1QyWGNhaGdydkRrQ05qRkttWXRaV0NxVzJwdlZNbVA5ZGdHa0x1M3JhTkZZTW5vVmN2cVVLS2ZLMzFudllwT1RhWXFFWlpQdUlVX0ZVZXNoajFzQ0NyajluTnh0Ykp3TkZ2OGhQUWtZWlIySWxoalZVM3fSAcgBQVVfeXFMTnU4bk5EXzlNOHlaZHh4eFZLZDB5MGdnZGd0Wm9IczdhUm1VeGl6WU1VcDNHZHBzSFNRb24tb2dPQkZsMGdCMzl0RFV3NFoyVE9pWnVZY0FxblBrcENJUGxJRzc4ZngtNTdGVXN1WXIxcTBoMnRQc093RVRTb3l2RnhQUEhaTHo0WklVYmlYNGRSY1ZOeDA4SmNmeGZIOGgtSE1DR3BLcWNjaUFPZ0RwSXBLQkRZSWFMUGFwQVNldlBqX3RiTG5VSTM?oc=5",
-    "t": 1796527680000
-   },
-   {
-    "k": "bola",
-    "s": "karawang bekasi disway",
-    "j": "Kabar Baik bagi Timnas Indonesia! Maarten Paes Dirumorkan Masuk Radar Manchester United - karawangbekasi.disway.id",
-    "c": "Kabar Baik bagi Timnas Indonesia! Maarten Paes Dirumorkan Masuk Radar Manchester United - karawangbekasi.disway.id karawang bekasi disway",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdThuTkRfOU04eVpkeHh4VktkMHkwZ2dkZ3Rab0hzN2FSbVV4aXpZTVVwM0dkcHNIU1Fvbi1vZ09CRmwwZ0IzOXREVXc0WjJUT2ladVljQXFuUGtwQ0lQbElHNzhmeC01N0ZVc3VZcjFxMGgydFBzT3dFVFNveXZGeFBQSFpMejRaSVViaVg0ZFJjVk54MDhKY2Z4Zkg4aC1ITUNHcEtxY2NpQU9nRHBJcEtCRFlJYUxQYXBBU2V2UGpfdGJMblVJM9IByAFBVV95cUxOdThuTkRfOU04eVpkeHh4VktkMHkwZ2dkZ3Rab0hzN2FSbVV4aXpZTVVwM0dkcHNIU1Fvbi1vZ09CRmwwZ0IzOXREVXc0WjJUT2ladVljQXFuUGtwQ0lQbElHNzhmeC01N0ZVc3VZcjFxMGgydFBzT3dFVFNveXZGeFBQSFpMejRaSVViaVg0ZFJjVk54MDhKY2Z4Zkg4aC1ITUNHcEtxY2NpQU9nRHBJcEtCRFlJYUxQYXBBU2V2UGpfdGJMblVJMw?oc=5",
     "t": 1796527680000
    },
    {
@@ -59,12 +495,12 @@
    },
    {
     "k": "bola",
-    "s": "Goal.com",
-    "j": "Jadwal Siaran Langsung Sepakbola TV Indonesia Hari Ini - Nonton Bola Live Malam Ini (Liga Inggris, Liga Champions, Liga Italia, BRI Super League / Liga 1 & Lainnya)",
-    "c": "Jadwal Siaran Langsung Sepakbola TV Indonesia Hari Ini - Nonton Bola Live Malam Ini (Liga Inggris, Liga Champions, Liga Italia, BRI Super League / Liga 1 & Lainnya) Goal.com",
+    "s": "Bola.com",
+    "j": "4 Pemain Chelsea Tampil Gemilang saat Hancurkan Liverpool 3-0, 2 Pengganti Jadi Pembeda",
+    "c": "4 Pemain Chelsea Tampil Gemilang saat Hancurkan Liverpool 3-0, 2 Pengganti Jadi Pembeda Bola.com",
     "f": "",
-    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNczZXMDRWXzdpM3ZTcUhwQlhqZzZKWWtqcFNNeHlKdklBN0RDaVVNNGxwSjlIM0owVnpGMVp1UVdadVdTVW1PekI3YUVuU0xIXy1TQ3NnTkctNG5SUzBza1lPUW1fX0JWcklkdWQ4Zmd5Wmg5ck1pcjdCdjdtelBEVzhFYXJNZElCZ0w5WF9Ub20yMmly?oc=5",
-    "t": 1796521381000
+    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdjVUaWFwZ09ZRUJZMzNRTDdlVWFIdmFFQmxOYUZSTGFvUWM2LVlCNkYtRTFuZmJsV3RITTN4clpkLTlHVlVNUEIwUHdnN1dydjF2d1VnUjZCYzY3WFZvczNWSV9jbmdwLVJUd3hKWHE5c1NWVEUtR0NERTJMcHg1RzQ2ZklPbmJOUURuWjJxYXVFRW1vRlVadElvRDR0MVkwT3BaT2xUWnlJcVQxTWJ1UHU2REdEUDk3LVdoUnVUaUJBMFFHcWk00gG7AUFVX3lxTE5Mekxacms3WXJFY1pjRC0tdW8zZUpUb0VzSmU2emdOQTRUZERWOGtVSnk0Y3FtMXRLWTdfNUVMOWtwcnlPRVZBdllkUUFpN2RuU2dBa1FLbTFTNWptZk1ibzRtZnV1bHYxUV8tS0NKeFdUWENMS3NHc0xPSlZWd3pPQmVPWFpFSlZEdUNMLTlZZ2hRNGdTSmJQWmVLeGpOVlVWNElmbWFYbkd5UXFKNkNsTDh5NVlDLWk3YUk?oc=5",
+    "t": 1796511637000
    },
    {
     "k": "bola",
@@ -77,30 +513,21 @@
    },
    {
     "k": "bola",
-    "s": "Suara.com",
-    "j": "Media Vietnam Soroti Lennox Heitinga, Anak Legenda Belanda yang Berpeluang Bela Timnas Indonesia",
-    "c": "Media Vietnam Soroti Lennox Heitinga, Anak Legenda Belanda yang Berpeluang Bela Timnas Indonesia Suara.com",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUXRkS0JkQk1oVWI0YTg5RlVMS29tenBSNG1HUkZaWlRGMU1UdnNaOFhPcS1xMGdpcGdTZDZYbnFrTHpRUDlBVGd1ekwyakp3dmJpRWVWNmJsSWNtZ3VRQi1fb0dZMmhmSEx5UUtHeFhGUEw4SEI5b1h6RXRGQWlXR2dZOGhkLUVZUWNoX28zRjFncjkzckR4TTZSZUtQakdiNkxQaWFvWVEwTGg3a2tsWlRXQVNTTUxmejFvS0lWQk1pQUUtZHhET3Iyak1RYVFNUmM4d2p0NNIB1wFBVV95cUxNT2dmUW9fR0Y1OXhIRlN2aHcxQUlSTzIxcHVwLXhUZE9IOW1sVndTZThRMEJ6aUtNZ1Q5TnZNRExQNlQ5NHVCampFaUpVQ2hqdEVVdEg4dDN4blRHdTB4Z3hlNUtzVDlMZHFmckdxZXFsdFhCdWJ6LXU4Y001T0lVWVNuaGtjdlo5NUJab1ZoVnlBb1VIYWEzV3R5WWNMckQxUjRCbGg1QTVOWU1hSkhKbENsemFLYTdRRFY3U0RWUHlMOW1YUTRRZVJQUkt2MjRQWXRtcUtiWQ?oc=5",
-    "t": 1796483100000
-   },
-   {
-    "k": "bola",
-    "s": "VIVA.co.id",
-    "j": "Sedang Berlangsung, Ini Link Live Streaming Chelsea Vs Liverpool di Liga Inggris",
-    "c": "Sedang Berlangsung, Ini Link Live Streaming Chelsea Vs Liverpool di Liga Inggris VIVA.co.id",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVlNvNlc3dWoyeVJ2TnhzLTVFeFN3TXMtMnlSMjFwRW0wbjNzakotUkRxUHJtVDlrRFhVOUYtMW5kcEJZcnA1T2ZKeVJuUjZCaTZ2Q1NaNnNHWlpPZHZMWnFXSXV5SmVmNnh3cmduQWkyeGxpU1l2ellQNG5lTHdEa1d0U080U1VnUE9ENlNXUi11VTItTVdGUUpBNEdPeUVUWjBFZW1HY096WWlnMi00eld0R1pBd9IBuwFBVV95cUxNYXRUdnd0cEVUcXo5UVBIRGkxWUgwQXhLbVFRTTg1TFJ3aVcyWjB1NWV2T2tBRHgtUFo1eHRZeG02SnVBLS1sMzMzUlRrSk94OEFweTVQZzYtblhBUERzMEczQ0J1OTJQT2xtMDVkSnU4SnVPT0RsV2E1SGhmVmNhUzN1Rm5rWXY3MnkzanRKWGtIUnJiRXlaX3lCUkFQN3F3d0h6aVZnT0wxT1NJNG1HbWo5VUM4ekwwcV80?oc=5",
-    "t": 1796473560000
-   },
-   {
-    "k": "bola",
     "s": "Inilah.com",
     "j": "Link Live Streaming Chelsea Vs Liverpool di Liga Inggris 2026/27",
     "c": "Link Live Streaming Chelsea Vs Liverpool di Liga Inggris 2026/27 Inilah.com",
     "f": "",
     "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNThqejlLcHEwaWtTX3NHOGRHakxHQWw1TmRyUVk5N0dSa3NOR2Mxc3VJNDBZVE4zOWlZWTl1VlFFbjhBc1RkbWNYeTJvTmVsb3FwbXdTdElPVHE0TklFQW8yNkxMSVNvbWE5NDFmUklybkJTN3FqZzVOUXNGdkhkZ3AyWG43MnFpYUMtSWhxbw?oc=5",
     "t": 1796471400000
+   },
+   {
+    "k": "bola",
+    "s": "VIVA.co.id",
+    "j": "John Herdman Terima Kabar Gembira, Anak Legenda Belanda John Heitinga Bisa Bela Timnas Indonesia",
+    "c": "John Herdman Terima Kabar Gembira, Anak Legenda Belanda John Heitinga Bisa Bela Timnas Indonesia VIVA.co.id",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS1JFRUJXdUgtcW1vSERlU2hSMEJuazI0OWlYYXkyVUJPRWRKSTZvMTlCdG9FVVBobG5tanFEbTBucUhzX3Q5WDZXQmJMM3FBNmFJTmQxTWktZ2xlNFp4R2xIS1lFOUZEVjMyQ25QbjFqRm1RbGNvUEM3WmtvbmZjRjFJZ2ZqM0ZmYm0ydFdqNkJPM1hWTWdWZUswVEFyM25HdVZKN2Q1X3hoT1piOGhrZmRVRXViYU5zZGJ6NGlmT3YtZzFWWWVuVm1Jd9IB0AFBVV95cUxQNVUwdjNnZkhtLVZ1OGlBSzZHQXlOZFFZbHJTWXBDSmNPb1RmVjduYmdWLWsyaDNhWWpnc0JaSkx6eWNlRUVLeDMtWWFCaEFHXzRJWVpvZ2xVYWkzSDBISXVrSVpNUUpYSVFOSHMtZUFEV2N0UUxWN0VXZldDa2E4VU5CODRYa2gtZUJoWFZLMEk3Wkw0elhEWDk2V0NsLS1JWEJlV0VnSEx5SWVsZXM2NlYtVG9FNzQ1UXNvQVpXenNhRmRlYmtuSHNxOWZ3dzEz?oc=5",
+    "t": 1796465280000
    },
    {
     "k": "bola",
@@ -185,12 +612,12 @@
    },
    {
     "k": "bola",
-    "s": "Liputan6.com",
-    "j": "Timnas Indonesia Terancam Masuk Grup Neraka di Piala Asia U-20 2027",
-    "c": "Timnas Indonesia Terancam Masuk Grup Neraka di Piala Asia U-20 2027 Liputan6.com",
+    "s": "Bola.com",
+    "j": "Timnas Indonesia U-20 Masuk Pot 3 Undian Piala Asia AFC U-20 2027: Potensi Jumpa Jepang hingga Korea Selatan",
+    "c": "Timnas Indonesia U-20 Masuk Pot 3 Undian Piala Asia AFC U-20 2027: Potensi Jumpa Jepang hingga Korea Selatan Bola.com",
     "f": "",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnpXMGl1SkJWTVFDSzhNaEgzQzhDMzBBQXJFLWFPd2JLMjFsOE00WXlaNVdJS1RzSUlXTkJhNTdtN08zbGxXaUlCZEZkLUpGLWxlT2ZSSjB5eDJUWVNsZl9JaDNKQ2otWElBOU9meThQanROTEtUMVc2VmplM1c3VUxKcmo5ZDM0bkxuODk5VFhobVA3YmlZVTdiMjNvcS1hUWhPVU9SS19zdWQtUElz0gGnAUFVX3lxTFBiamVwdG1kc1lua3hWN1hQTnJVcm45aFZ1ZmlZMmxLUzQzb1lBRTI5bHVUeUpkVlVjQkROSHVZSWdDRmhBaGxLNEhKQi0tTS1CWDlVV1JmczR2OUNGMnVyZHFnRFEwY0haTy04aENPUkVQOUR5NUF4Z0hmUUNwN1ZzbmtmQVNzUUJXS2lvMThUd0dZT2ptTC1PRmhuOGFGMFlHck5xdWs4?oc=5",
-    "t": 1796379240000
+    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNeUc0NHA5OFJzaTNScm9yQTd2U285MVUyY0hUci1qenBhVzJTdTdZRkRadG9RaTFwcVNvYlhhV1dCd2h1dGswR0dSdXpLUUZCMUF6eGdkZUNvSHpiWmNCVVZMVWdaY3ZPS01ZRHB5VEtqOHJwN3RKeWh5cVBxUUlOR1FPYVJGSmdvaE5kcklTdXNRdmE1dm83amx3MFVLSnV3LVluemFqZVN2eXQ0ckUtMkdMRGZBV2V4T3MxakxWa3R1ZGdMeXNJSVZtN3dwdXk0VEJpU2czWFZLZDlzNFZxS2J5SDJwd9IB1wFBVV95cUxNcWY1Y3ZTVl9XQUJlcTAyLXU3OC1sOG42U2VMMzJYQ21WNVpVcmMtNVpuTzJsSkxia3k1ZUpBWDJ2WVQxbk5lQkhtX0RjOEpWaExOT3ZrWnJxdkhuaHQ4U1poR0d6YVVkWTZRa3d3MGdTZzQyMmNQU3g3RmhVUTlRRmdkdV8wV19Eak83QW1FVjI1WUxOZWNFZFBFOVhCclpweU9ERUdsU0hhZDFlS2R0NHdlR1NPcGJmTGNIS2NyNDRMdGtOY3UxX2YxYjlPQzBneXhfRGowdw?oc=5",
+    "t": 1796378400000
    },
    {
     "k": "bola",
@@ -200,6 +627,15 @@
     "f": "",
     "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUXAzNmNaaVJDeG14SDFKR1ZXc3Faa1h1Y21lWUNQRmNLWDZyTUNaaWtvSE5nS0I3NHg5b0M3UDRMaFZXYTZSNzdCajN1TFQ2X1ozcDdRQ3ZwRHpQZFZ4UGZ1cGx0R3B0NEE5blpENGU1U2ItcnM4T2Jsakoyb3VyQU1GMTRSTkg3N2h4T0tPNzhtZF9OamVWMHZDeXJmTWpoSG1YS0ZMc1Z6YzNMRy1TU2pCU0ZBWG1vS0FV?oc=5",
     "t": 1796375369000
+   },
+   {
+    "k": "bola",
+    "s": "detikSport",
+    "j": "MU Lupakanlah Liga Champions, Degradasi Sudah di Depan Mata",
+    "c": "MU Lupakanlah Liga Champions, Degradasi Sudah di Depan Mata detikSport",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXQtUUhIUHNlY1RiRnFOTG9LMGdjV1BCcmVNdHdJSmdUZ1ZqU2hkcnluM1oxbkpsRXRWLWFVZkpnWHZrQ19ONGRmM1ZMVlRJUXQ5RVZxUDU1QTk3UXpVQUtsQURmZ1otZ0NsU1JQTElRRjRLakFkMzdlYmcyTnVoZDRySFlzb2pvWW5sRXFjQ3djSE5ON2dRaVRiWG1wd0l6RHRIalFTLWdRNmc3aXZYVXJZbWw4d9IBuwFBVV95cUxOQXdfbDFqdDFpSVphUE01SWZ0cTRNRGx4dE0wRUxva0x1QjBFRVhERXpFVXdhdy1FbGlFWDlGQlVuSnFRN084eTFwQ3g4ZWRCSFJCVEM1OGhPcHVPbjZRamJwYmFuc2NtSlBRdHoxZ18tMWVYREQ4SmRnRTQzemFPcm4zdHdXSVBURjRPVkthb1JlMHlITzJ2YVJVdG92ajJwSzJyX1JRdEd4ckVrVmNiUU54aU1OazV0STVZ?oc=5",
+    "t": 1796299200000
    },
    {
     "k": "bola",
@@ -328,6 +764,224 @@
     "t": 1790297885000
    }
   ],
+  "nasional": [
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Kiat memasak pasta tetap kenyal \"al dente\" a la Italia",
+    "c": "Penulis buku memasak Giada De Laurentiis membagikan sejumlah cara memasak pasta yang kenyal al dente a ...",
+    "f": "https://img.antaranews.com/cache/800x533/2020/02/12/WhatsApp-Image-2020-02-12-at-08.38.25.jpeg",
+    "u": "https://www.antaranews.com/berita/5902951/kiat-memasak-pasta-tetap-kenyal-al-dente-a-la-italia",
+    "t": 1796601276000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Qatar: Komunikasi AS-Iran sebagai pijakan menuju perdamaian",
+    "c": "Perdana Menteri Qatar Sheikh Mohammed bin Abdulrahman Al Thani mengatakan negaranya telah berupaya selama hampir enam ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/07/PM-Qatar-dan-Menlu-Sheikh-Mohammed-bin-Abdulrahman-Al-Thani.jpg",
+    "u": "https://www.antaranews.com/berita/5902947/qatar-komunikasi-as-iran-sebagai-pijakan-menuju-perdamaian",
+    "t": 1796600933000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Pemkab Garut: Dua pegawai Wabup Garut yang digrebek di hotel bukan ASN",
+    "c": "Asisten Daerah (Asda) 3 Sekretariat Daerah (Setda) Kabupaten Garut, Jawa Barat, Margiyanto memastikan dua ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/IMG_20261206_140320.jpg",
+    "u": "https://www.antaranews.com/berita/5902943/pemkab-garut-dua-pegawai-wabup-garut-yang-digrebek-di-hotel-bukan-asn",
+    "t": 1796600414000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Lisa BLACKPINK rilis single jelang Natal hingga BYD gandeng FIA",
+    "c": "Kanal hiburan, gaya hidup, teknologi, dan otomotif ANTARA pada Minggu (6/12) menyajikan beragam berita menarik mulai ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/WhatsApp-Image-2026-12-06-at-08.56.47.jpeg",
+    "u": "https://www.antaranews.com/berita/5902939/lisa-blackpink-rilis-single-jelang-natal-hingga-byd-gandeng-fia",
+    "t": 1796600070000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Pakistan gagalkan penyanderaan massal di proyek tambang Reko Diq",
+    "c": "Sekitar 1.700 orang berhasil diselamatkan dalam operasi penyelamatan sandera dan pembersihan lokasi selama 24 jam di ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/pasukan-keamanan-Pakistan-provinsi-Khyber-Pakhtunkhwa.jpg",
+    "u": "https://www.antaranews.com/berita/5902935/pakistan-gagalkan-penyanderaan-massal-di-proyek-tambang-reko-diq",
+    "t": 1796599963000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Volvo rilis remot kendali jarak jauh untuk truk VNX di Amerika Utara",
+    "c": "Volvo menghadirkan fitur kendali jarak jauh bernama Remote Steer untuk truk pengangkut berat VNX di Amerika ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/07/volvo-truk-vnx.jpg",
+    "u": "https://otomotif.antaranews.com/berita/5902931/volvo-rilis-remot-kendali-jarak-jauh-untuk-truk-vnx-di-amerika-utara",
+    "t": 1796599782000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Hujan gol di Metropolitano, Real Betis kalahkan Atletico Madrid 6-5",
+    "c": "Hujan gol terjadi saat Real Betis mengalahkan Atletico Madrid dengan skor 6-5 pada laga lanjutan Liga Spanyol 2026/2027 ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/07/IMG_20261207_062238.jpg",
+    "u": "https://www.antaranews.com/berita/5902927/hujan-gol-di-metropolitano-real-betis-kalahkan-atletico-madrid-6-5",
+    "t": 1796599462000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Jakarta diperkirakan hujan ringan pada Senin sore hingga malam",
+    "c": "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) memprakirakan cuaca di wilayah DKI Jakarta hujan ringan pada Senin ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/11/24/IMG20261119144848_053323.jpg",
+    "u": "https://www.antaranews.com/berita/5902923/jakarta-diperkirakan-hujan-ringan-pada-senin-sore-hingga-malam",
+    "t": 1796598008000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Cara memanfaatkan program hapus sanksi pajak",
+    "c": "Kementerian Keuangan (Kemenkeu) membuka program Pengurangan atau Penghapusan Sanksi Administrasi (PSA) untuk ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/07/20261207-Cara-memanfaatkan-program-hapus-sanksi-pajak.jpg",
+    "u": "https://www.antaranews.com/infografik/5902915/cara-memanfaatkan-program-hapus-sanksi-pajak",
+    "t": 1796598000000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Gol salto Ardon Jashari bawa AC Milan taklukkan Parma 1-0",
+    "c": "Gol salto gelandang Ardon Jashari membawa AC Milan menalukkan Parma dengan skor 1-0 pada laga ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/07/1000096220.jpg",
+    "u": "https://www.antaranews.com/berita/5902919/gol-salto-ardon-jashari-bawa-ac-milan-taklukkan-parma-1-0",
+    "t": 1796597773000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Tim balap sepeda Indonesia raih 14 medali di Track Asia Cup 2026",
+    "c": "Tim nasional balap sepeda trek Indonesia mengoleksi total 14 medali dalam tiga hari perlombaan Track Asia Cup 2026 yang ...",
+    "f": "https://img.antaranews.com/cache/800x533/2026/12/04/Indonesia-Track-Cup-II-2026-050526-RRY-6.jpg",
+    "u": "https://www.antaranews.com/berita/5902911/tim-balap-sepeda-indonesia-raih-14-medali-di-track-asia-cup-2026",
+    "t": 1796594859000
+   },
+   {
+    "k": "nasional",
+    "s": "Antara",
+    "j": "Pendaftaran kandidat Komite Eksekutif PSSI 2027-2031 ditutup",
+    "c": "Pendaftaran kandidat Komite Eksekutif PSSI periode 2027-2031, yang di dalamnya termasuk ketua umum dan wakil ketua ...",
+    "f": "https://img.antaranews.com/cache/800x533/2019/02/28/logo-pssi.jpg",
+    "u": "https://www.antaranews.com/berita/5902907/pendaftaran-kandidat-komite-eksekutif-pssi-2027-2031-ditutup",
+    "t": 1796590710000
+   },
+   {
+    "k": "nasional",
+    "s": "Media Nikel Indonesia",
+    "j": "Indonesia Pangkas Kuota Produksi Bijih Nikel 2027 Maksimal 250 Juta Ton, Harga Ditargetkan US$19.000",
+    "c": "Indonesia Pangkas Kuota Produksi Bijih Nikel 2027 Maksimal 250 Juta Ton, Harga Ditargetkan US$19.000 Media Nikel Indonesia",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdWV0WXJ6b1F1V2FUeFR1MnREajY4RENEX2pQMHh1eG1pMTM5LUlPd0hEWXktYUxiWGVXcHFGcVZ4OHZpSEU3YmcxR29udk95RGZlMWxLdy1DSkZaZkdMTzZ0bnJKeGdka25mblFtTXN0LVoxRWhIaUpkaXMzMUNHRFhMNVNKNnFseWVDRnFkN3lqZmRNcEZMcTFxX2plQ3ZlT1pPZXRBWmdycThzT28xcUs0TVZaSllaaVJ4bnBhdVlXd0tEdmtmZVN3?oc=5",
+    "t": 1796343341000
+   },
+   {
+    "k": "nasional",
+    "s": "DDTCNews",
+    "j": "OECD: Indonesia Perlu Genjot Produktivitas untuk Jadi Negara Maju",
+    "c": "OECD: Indonesia Perlu Genjot Produktivitas untuk Jadi Negara Maju DDTCNews",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUtCSGFfWWd0ekpHUXNNN1F3ODl0eEN0YzdVOFZOeVVqZ0RjVlFxc01lcUlsc3RkcU1yZ1lVd1RJcERYWTc0eWNqdUpGS0dOZGxlYkFhd1J5THd4WW54WkJHdTc1WHpQTndHNVFESDJLWVAtcGszMDEzMWcyNGl4eHM4TlZ4VTFXSmI5Ym02ZTRIRVVGcEh2Q0V5THRteVVibXRKWm5zaWRKS28zTjVVbE5R?oc=5",
+    "t": 1795696200000
+   },
+   {
+    "k": "nasional",
+    "s": "Majelis Ulama Indonesia",
+    "j": "Konferensi Muslimah Indonesia Bakal Rumuskan Agenda Strategis Nasional - MUI",
+    "c": "Konferensi Muslimah Indonesia Bakal Rumuskan Agenda Strategis Nasional MUI - Majelis Ulama Indonesia",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjAzMU1TZXJLMkJReVRMdVZKZlZ3dGppNDNGR2xlQ2ZXU3B4Q2Y5ZVh3dHFGT3JERHhaRHBQRDAyTXZvZWdKdzM1ZzNUTXl4SGZzQ0pENEhsNjZmWEtYMlZJUjFsU28zQnkyMjV1dkVVVm5KenBtMlA0Z2pPbFVUcVdIZHFtaWtzZkRQYTZGYmtrOHg1Qk13UkRGQ3h5RFlNZlE?oc=5",
+    "t": 1795334400000
+   },
+   {
+    "k": "nasional",
+    "s": "Ortax",
+    "j": "IMF: Rasio Pajak Indonesia 11,8 Persen, Terendah di ASEAN",
+    "c": "IMF: Rasio Pajak Indonesia 11,8 Persen, Terendah di ASEAN Ortax",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83LXlqY2JFY1N2SWN6TllaUlV3Vk5sVTR6bjRhMmNoc1FQaWhKcUZjU3NtRndFR2dIZ2V5aDBJZDY0TF9UdHZUSHdvZG52c0sxYlZtdE9JNzNXcUZ3ektacHpEVTJmWXhINVA4aDlITkYwVzQ3OXIwRkp1UGN5QQ?oc=5",
+    "t": 1795075200000
+   },
+   {
+    "k": "nasional",
+    "s": "Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
+    "j": "Kebijakan Indonesia Tentukan Harga Minyak Sawit Dunia, Bursa Sawit Nasional Jadi PR Berikutnya",
+    "c": "Kebijakan Indonesia Tentukan Harga Minyak Sawit Dunia, Bursa Sawit Nasional Jadi PR Berikutnya Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV0txT0NGWklFdElYU3lLTXBhTkJxTjRKUkd3R0FCLXp2dUZRNXByWUxrbkFNcDdxdnZ2UXhjOUp0cGR2MnA1dm5PWHV1MnRfaWE5WnR2TjhwRmZNX3FSUlBEcjhKVS1pRV9kM1JnV0FvdEdBRDdiOTdQSDRIZkgxaFNhRUR6aHNxaWM2dGtFTGxpMmsxWWh0UDMzU3Z3YmI5Y3VmLVRtLTZBUXVqU2VkalpVRjdQUC1ydFBQZGVn?oc=5",
+    "t": 1794988800000
+   },
+   {
+    "k": "nasional",
+    "s": "Tribratanews",
+    "j": "Polri Dalami Dugaan Penyelundupan Cip Nvidia Indonesia ke China",
+    "c": "Polri Dalami Dugaan Penyelundupan Cip Nvidia Indonesia ke China Tribratanews",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1ExZkRJc2J5bmktS0xjSWRYM21XVXVyVmVTemhMeEpfcE10TlNGUmFrZW9PUmlUS0EtUjE4S2pzeFNNYWM2dU1nYjNuWE9fNkpGVDNkVlpkYmQxa01pTERGY2dKcXFnY2tCZXdVSjY5Um5OYzNSLXhZWXg2QmhMTHUyT2Rlbm9qREdYdEczekpXYkpjTkRzbXlGU2gxQmFPVmFrUUstWQ?oc=5",
+    "t": 1794902400000
+   },
+   {
+    "k": "nasional",
+    "s": "beritanasionalupdate.com",
+    "j": "Survei INSS: Dukungan Tinggi untuk Soeharto Sebagai Pahlawan Nasional",
+    "c": "Survei INSS: Dukungan Tinggi untuk Soeharto Sebagai Pahlawan Nasional beritanasionalupdate.com",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1cwSVZSV2JGREZjdkJyQTRyVXJhWmJZajZGQjNpS1dyVDJCaHBfbWE4enZfUm5pTUZFbk5jc1U4c2t6S29WNFlkYUpuSGxuTldvMXE3Q21HdC01MUxKdFVKTHZvbUdWaW9UempkTjNXSXR2RG90NVFwLTQ5LV9meWxDaVh2b2Z0cnN1b1VSVkFTRkQtM1FGV2ZreGhaanpCUHVIdC03eDJBMnEyNEQzZVp3eDFGU0ZEZVRxUEVzRFVRVG1GTV9YU2cwSUVvUEtzTk84dg?oc=5",
+    "t": 1794816000000
+   },
+   {
+    "k": "nasional",
+    "s": "Bappenas",
+    "j": "Talent Fest MTN 2026 Perkuat Ekosistem Talenta Nasional menuju Indonesia Emas 2045",
+    "c": "Talent Fest MTN 2026 Perkuat Ekosistem Talenta Nasional menuju Indonesia Emas 2045 Bappenas",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3E4WlBUUUxLVHJkZUJKN1hWcld0RGZ2bTNsdDNSYzUxN1I0LTYzTURxVlpMc3FQeS1MYjNlcVc0LTJ3ZERCQWp5YVhnUDIwWF9ta19XbDNTODZ6OU9QNDVwVkpOS2Nxd2VzVHVjbUoyVnBDLWwtSmlNdldxRHdVOFJMQ1FCOHJheW5nNnhsN2tTT2dKOTVOREI3LUFHbWc5bTVDTUxHdnpnR0h3YUxiT3FKVFhaanh3MFUwNjNEZw?oc=5",
+    "t": 1794384000000
+   },
+   {
+    "k": "nasional",
+    "s": ".:: Pemko Medan ::.",
+    "j": "Pimpin Upacara Hari Santri Nasional 2026, Rico Waas Ajak Santri Kuasai Teknologi dan Perkuat Persatuan Menuju Indonesia Emas",
+    "c": "Pimpin Upacara Hari Santri Nasional 2026, Rico Waas Ajak Santri Kuasai Teknologi dan Perkuat Persatuan Menuju Indonesia Emas .:: Pemko Medan ::.",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZGctS1ZHYnlfc0tVZkhidVR5WkVGY3lWTmVidFBDQXlQVE1BMURldFVnQXhlbjhuZE5TMmRBWGFETUc4aGtzRDhER1hSalMzZ3J3aW1UMkVBa1phOHFPalJ4cU9pSjRBNU5peXVVRzhPdmd0THR0V09DNFpMQ0dCT3F0UWxjMF9fbndrNjBCRm5OZUxEMlI2eXU1SnZyWDg3Nm1OMWdqaXhBNFdDWWx6RDdoMDBUMzByOXBER0Z0X0ZORS15WDFVenM0cHprXzl4dWVkSFREZDA2a0dfcVhLY2hKNllrX2lYUE96ZHNnYm03RmUxQmdMNVBuOVdIT1J3UXc?oc=5",
+    "t": 1792652400000
+   },
+   {
+    "k": "nasional",
+    "s": "Dinas Kelautan dan Perikanan Aceh",
+    "j": "Selamat Memperingati Hari Tentara Nasional Indonesia!",
+    "c": "Selamat Memperingati Hari Tentara Nasional Indonesia! Dinas Kelautan dan Perikanan Aceh",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMnhoYTR1eDVFSVkyaUp5RGt0eDgxazViX2Z6UzJFcVhFYkIwNk1NS0hnQkFTNEc2aWkyQzNoYkhROFBZQm90Vy1lamFBYl91QzZjQzUxVzJ0NTRuZlZoTS1YMG1MZWdHUGRIM0hNSDNHSjZpUjhHS0NiSWk3SEdETkh6VzI4Y0NCNjlLWFAxMzd1R051ZW52VGtJaVNZVnk4Y0E?oc=5",
+    "t": 1791183600000
+   },
+   {
+    "k": "nasional",
+    "s": "Pemerintah Kota Depok",
+    "j": "Rayakan Hari Komedi Nasional, Pelawak Tanah Air Sukses Hibur Warga di CFD Depok",
+    "c": "Rayakan Hari Komedi Nasional, Pelawak Tanah Air Sukses Hibur Warga di CFD Depok Pemerintah Kota Depok",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhGRjlSR3c5NDF6VzRRUVFYLWNnQXljNFB0SHVmeUV4YmtIdU41NFFnQUN3eGFDcEVSVTFVWlFhQWxGbkJVcFZXOXJNWkg0X21UOHQwRm1aX2RlQ29KUGZqMnhWX2lnMUVKUHdxOTNBdW1LSDVkMnNoeDJwYzlDb2Ffdkw0eS04dEpmVHBJMjRwd18xSW9qWmZ1RWFfNmZpSVREcHROaVc?oc=5",
+    "t": 1790497585000
+   },
+   {
+    "k": "nasional",
+    "s": "beritanasionalupdate.com",
+    "j": "Survei INSS: Dukungan Tinggi untuk Soeharto Sebagai Pahlawan Nasional",
+    "c": "Survei INSS: Dukungan Tinggi untuk Soeharto Sebagai Pahlawan Nasional beritanasionalupdate.com",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjVYajN2ZWpseWt0ZU9lZFdLR1FvR3FZZmRpQmNRaFhFQVBvTVczUm5yR3ROZ0E0bnQ0QkpQQ254VlpEcDBLMTE5c0NLNE1PVDBacTBpTzExVi02UzR2a3FnVUhxakJPSnlIWEwyd3Nld1NpYjFsZDVNQ0lYandBYzdOUklTeVNtRjJRbGpRdTdEOE5XdElseWpLQXMyZHdvMVdxTmUydDNyWXJhcjV0V2hiM00zLXN6VXgzUGI5OUFNdC1hRHhaNFIwQnVZYlpDT2FNYVJrdUtROFo2eEE?oc=5",
+    "t": 1787468400000
+   }
+  ],
   "internasional": [
    {
     "k": "internasional",
@@ -391,15 +1045,6 @@
     "f": "",
     "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQS00eUEtYmd1dXBEVGNTQnBjVUlLR0tZeHZvMWN4cXhYbl9GOU1XNjk3YjRuSWZWU2d4RU1xR01zOXZ6WEx4cmY0VXBfclpkOE53WDdpd3NHRVVQWk1vbWR5NnR6eWFnWkxsc185MS1EaUZ0WC1XVFk0TWtYZzRpMVdzdDZwTHQ5TnNpSGdkY3F0NWhWT1E?oc=5",
     "t": 1796293860000
-   },
-   {
-    "k": "internasional",
-    "s": "Vatican News",
-    "j": "Mahkamah Internasional mengakui terjadinya “genosida” terhadap etnis Rohingya di Myanmar",
-    "c": "Mahkamah Internasional mengakui terjadinya “genosida” terhadap etnis Rohingya di Myanmar Vatican News",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTHBuMDB2S2ltclJhSmJXaWo1NHhFS0tOWWFZOThfaGlyQnNDSEhSQTB1RHhQc3lPMGtqZDYzbnBkTDRNTkU0cVVwWkpBeGxRYnpCNW5vLUh0QjBsb3dGU1dNVXNYbGgzaE1RVE9pRkZSVkVZZnAyRUltNWNpVmZJRXZ0X0tEdHhhMkFLV3R4WFVHZmhMczI0VTdmWS1XRGsxOWVhNVczTlo?oc=5",
-    "t": 1795075200000
    },
    {
     "k": "internasional",
@@ -470,15 +1115,6 @@
     "j": "5 Berita Terpopuler Internasional Hari Ini",
     "c": "5 Berita Terpopuler Internasional Hari Ini detikNews",
     "f": "",
-    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOEFHVzRKUVhpN1RHRHB1bTdrN3J0aUpTMnlkUlllZU1qY2R6dTdxdGk4a0x5cWljUUpzXzc1TTF0MTMxWUM5ZEdFdGlfNzhBSnR6ajNUejR6Xzd1MFJIakw1WG90NmgwRVZVSlZ3MEJ5UXJtMlJaSzliYWZzbUpmQ1pNVFM1Y3UyYTRoU3dydUtSalHSAZgBQVVfeXFMTXpRc0tFRmQwWUx4YXNIQjB1SmhtLURwaEFiejU5MWVNS21Vc1JRN19kN1B5YnVFM2ZkWW5wNjcxbXdZdUlEV1RLSVlEY0dHY1NlNmNqeml0dzZSLWh6eVcxam5RaVFBcUNMaXdLVEVUamxQdGZDdG9EeGhxeUJiWmVqYTZ5T0xhLTd3NE92dGh5UnEtMjdZWkI?oc=5",
-    "t": 1791788400000
-   },
-   {
-    "k": "internasional",
-    "s": "detikNews",
-    "j": "5 Berita Terpopuler Internasional Hari Ini",
-    "c": "5 Berita Terpopuler Internasional Hari Ini detikNews",
-    "f": "",
     "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeDNSTFFPN3o1V2pXaEFjQlgyNkVaXzN3alJIeUVMVXlrRWFkZk5jZTNWQzV5RnZxNlg2Vmk3c05qZ2pGTlBmNE5JWU9SMGlreWhvNVV6SHV3QzdFLVVIS0YzUEZxSmN5OWZmbExHeHM3ZjdSMUFTaFNBN2lBV204VHBWamdnZzRkdTE5LVh0STZUTTDSAZgBQVVfeXFMT1hESk03STdRM2tvZ0ROajdaeVo4Q1U5VEhWa0hOWnE1ZmFMNVVkMk90YmZPWnNKN2wxQkFDOTVvOFNXY0MxNzFBWkllcEFtQk9qWXVXc01GdHNRcldLWEI2YXdpWV9ZdERpUEJBbzhTMWs3R2hYMXFxSnlmQnM5WGV0RTFBd3FMOF9jYWNWbFBvbUFqOFFWRWo?oc=5",
     "t": 1791529200000
    },
@@ -493,12 +1129,30 @@
    },
    {
     "k": "internasional",
+    "s": "detikNews",
+    "j": "5 Berita Terpopuler Internasional Hari Ini",
+    "c": "5 Berita Terpopuler Internasional Hari Ini detikNews",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNk9UcE9ic0xWTG1CM1M4Z1Z2cWVRMEJMUkl1TFh0OE1BMGVpMXhyODhqblI1N2xGLVFLMV8tc2pZLUswUHNxYzFYRzlCaE5DY190b05fOTJJcWRVSkE1US1rVHFQTkNMbEw0Ynh0Q1A1SFM4MnpEUE04bUI5XzVaQ0tLYks2MFJrOE80UXBRUUZUd0XSAZgBQVVfeXFMTlA0SFVqckc2UWNldHdIMFhTa3lYVEs5YjZKZnFHSnZ0QzdHa2RmOEtoQ1llRWkwdGE4ZGVTNWh5LUVIQ0o1M0pNaVJLX1JrZUpJTFRxRXdsdDJsV1I0Q1JzdGRfcVNuUnRkUS01cTFMN2tUb29XZnJJRHF3YjYxZmtwZmJOSGRjYzB6UW5pS0RfQ0YxNUN3VGk?oc=5",
+    "t": 1790751600000
+   },
+   {
+    "k": "internasional",
     "s": "Antara",
     "j": "Kerja sama bilateral: Pengertian, tujuan, dan contohnya",
     "c": "Kerja sama bilateral merupakan hubungan kerja sama yang dilakukan oleh dua negara untuk mencapai kepentingan bersama. ...",
     "f": "https://img.antaranews.com/cache/800x533/2026/09/03/komite-bersama-perdagangan-dan-investasi-indonesia-malaysia-2855932.jpg",
     "u": "https://www.antaranews.com/berita/5740309/kerja-sama-bilateral-pengertian-tujuan-dan-contohnya",
     "t": 1789384180000
+   },
+   {
+    "k": "internasional",
+    "s": "detikNews",
+    "j": "5 Berita Terpopuler Internasional Hari Ini",
+    "c": "5 Berita Terpopuler Internasional Hari Ini detikNews",
+    "f": "",
+    "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRjFwdEM0cWNUSGUyNmR2NEw0ZFQ1US12aWdpa3hXZ21RVEYyLThTQTVyb2t1cW5vVTlCdFZCbWxPbm0tcnhzdi1hXzNoWEs4U1ZfTy16SHJkTHY0UTQwUWtRN3kxMFUyRVVxUHFpZUs1YURMMkxoYjhOS3RNMEtRQjhXTlR3c3k4S1hJN0VWRjU5U1HSAZgBQVVfeXFMTnFHZFNsQXhKRUZsWHA0ZUp1aE1Fa1VEa1NfVjdRMTBsbjE5SEJvLTk4VVBGR204dTR3QkEzQnFlN01kLXlFbzkzSWY1X3dTODJhclN0NzNyMEV3Yk9pbkRsVk4xQWEzMTg2WGlxUVJaTDg4Qmwyc2RxN3BfbFRfQ0FvbGNqRFNSNWdhb0czQnRhSzVJcTNQUmY?oc=5",
+    "t": 1789023600000
    },
    {
     "k": "internasional",
@@ -547,6 +1201,33 @@
    }
   ],
   "teknologi": [
+   {
+    "k": "teknologi",
+    "s": "Detik Inet",
+    "j": "Babak Baru Kasus Jensen Huang, Jaksa Agung AS Ungkap Temuan soal Nvidia",
+    "c": "Jaksa Agung AS mengungkap belum ada bukti Nvidia melanggar hukum pidana. Namun, penyelidikan chip ke China dan pemeriksaan Jensen Huang berlanjut.",
+    "f": "https://akcdn.detik.net.id/community/media/visual/2026/12/04/ceo-nvidia-jensen-huang-saat-dicecar-oleh-para-senator-as-1796366203872_169.jpeg?w=360&q=90",
+    "u": "https://inet.detik.com/cyberlife/d-8786325/babak-baru-kasus-jensen-huang-jaksa-agung-as-ungkap-temuan-soal-nvidia",
+    "t": 1796600709000
+   },
+   {
+    "k": "teknologi",
+    "s": "Detik Inet",
+    "j": "Bocoran Galaxy S27 Ultra: Layar 3.000 Nits, Apa Keunggulannya?",
+    "c": "Samsung Galaxy S27 Ultra dikabarkan punya layar 3.000 nits, naik 15% dari Galaxy S26 Ultra. Simak keunggulan dan manfaatnya bagi pengguna.",
+    "f": "https://akcdn.detik.net.id/community/media/visual/2026/02/25/galaxy-s26-ultra-1772012881527_169.jpeg?w=360&q=90",
+    "u": "https://inet.detik.com/consumer/d-8786323/bocoran-galaxy-s27-ultra-layar-3-000-nits-apa-keunggulannya",
+    "t": 1796598938000
+   },
+   {
+    "k": "teknologi",
+    "s": "Detik Inet",
+    "j": "390 Tengkorak Pria Muda Ditemukan, Diduga Korban Perang",
+    "c": "Para arkeolog menemukan tengkorak 390 pria muda dan 22 ekor kuda dari bawah sebuah amfiteater Romawi di Cartagena, Spanyol.",
+    "f": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/tengkorak-di-kuburan-massal-cartagena-1796470264286.webp?w=360&q=90",
+    "u": "https://inet.detik.com/science/d-8785868/390-tengkorak-pria-muda-ditemukan-diduga-korban-perang",
+    "t": 1796597105000
+   },
    {
     "k": "teknologi",
     "s": "Detik Inet",
@@ -627,33 +1308,6 @@
     "f": "https://akcdn.detik.net.id/community/media/visual/2025/05/30/ilustrasi-menggunakan-smartphone-atau-whataapp-1748579035406_169.jpeg?w=360&q=90",
     "u": "https://inet.detik.com/cyberlife/d-8785553/india-bakal-matikan-whatsapp-jika-kartu-sim-dilepas",
     "t": 1796541537000
-   },
-   {
-    "k": "teknologi",
-    "s": "Detik Inet",
-    "j": "Mengenang Karya Charles O'Rear, Fotografer Ikonik 'Wallpaper Windows XP'",
-    "c": "Charles O'Rear, fotografer di balik foto ikonik Bliss yang menjadi wallpaper bawaan Windows XP, meninggal dunia pada usia 84 tahun.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2017/11/22/1338eaa8-d764-481a-b1ce-0faf13becf46.jpg?w=360&q=90",
-    "u": "https://inet.detik.com/fotoinet/d-8785495/mengenang-karya-charles-orear-fotografer-ikonik-wallpaper-windows-xp",
-    "t": 1796537745000
-   },
-   {
-    "k": "teknologi",
-    "s": "Detik Inet",
-    "j": "Inggris Larang Lembaga Publik Bayar Ransomware, yang Melanggar Bakal Didenda",
-    "c": "Lembaga penegak hukum selalu mengimbau korban serangan ransomware agar tidak memenuhi tuntutan tebusan para peretas.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2025/01/22/ilustrasi-kelompok-hacker-ransomware_169.jpeg?w=360&q=90",
-    "u": "https://inet.detik.com/security/d-8785383/inggris-larang-lembaga-publik-bayar-ransomware-yang-melanggar-bakal-didenda",
-    "t": 1796534346000
-   },
-   {
-    "k": "teknologi",
-    "s": "Detik Inet",
-    "j": "Charles O'rear, Fotografer di Balik Wallpaper Ikonik Windows XP Tutup Usia",
-    "c": "Charles O'Rear, fotografer yang memotret wallpaper ikonik bawaan di dekstop Microsoft Windows XP meninggal dunia pada usia 84 tahun.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2017/11/22/8f233cd0-0588-40bf-8f7d-031c1b38444d_169.jpg?w=360&q=90",
-    "u": "https://inet.detik.com/cyberlife/d-8785378/charles-orear-fotografer-di-balik-wallpaper-ikonik-windows-xp-tutup-usia",
-    "t": 1796530558000
    },
    {
     "k": "teknologi",
@@ -872,768 +1526,6 @@
     "t": 1763107200000
    }
   ],
-  "nasional": [
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Lazio kejar ketinggalan dua gol untuk tahan imbang Atalanta 2-2",
-    "c": "Lazio mengejar ketinggalan dua gol untuk menahan imbang tim tamu Atalanta dengan skor 2-2 pada laga lanjutan ...",
-    "f": "https://img.antaranews.com/cache/800x533/2020/04/27/Screenshot_20200427-061718_Samsung-Internet.jpg",
-    "u": "https://www.antaranews.com/berita/5902867/lazio-kejar-ketinggalan-dua-gol-untuk-tahan-imbang-atalanta-2-2",
-    "t": 1796578204000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Persiraja Banda Aceh tahan imbang PSIS Semarang tanpa gol",
-    "c": "Persiraja Banda Aceh menahan imbang tanpa gol PSIS Semarang pada laga lanjutan Pegadaian Championship 2026/2027 di ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/334452.jpg",
-    "u": "https://www.antaranews.com/berita/5902859/persiraja-banda-aceh-tahan-imbang-psis-semarang-tanpa-gol",
-    "t": 1796576296000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Wamentan Alim ajak alumni IPB kawal Brigade Pangan di Sumatera Utara",
-    "c": "Wakil Menteri Pertanian (Wamentan) Alim Setiawan Slamet mengajak alumni Institut Pertanian Bogor (IPB) di Sumatera ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/9BBD5041-235F-4112-9A55-8ADFDE7A8D7A.jpeg",
-    "u": "https://www.antaranews.com/berita/5902855/wamentan-alim-ajak-alumni-ipb-kawal-brigade-pangan-di-sumatera-utara",
-    "t": 1796576002000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Seorang pengasuh jadi tersangka kematian balita di daycare Pekanbaru",
-    "c": "ANTARA - Kepolisian menetapkan seorang pengasuh daycare di Kecamatan Sukajadi, Pekanbaru, berinisial SM (56), sebagai ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/AB_SEORANG-PENGASUH-JADI-TERSANGKA-KEMATIAN-BALITA-DI-DAYCARE-PEKANBARU.jpg",
-    "u": "https://www.antaranews.com/video/5902839/seorang-pengasuh-jadi-tersangka-kematian-balita-di-daycare-pekanbaru",
-    "t": 1796575686000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "PPBM-KI perkuat pemahaman HR terkait Regulasi Ketenagakerjaan",
-    "c": "Pusat Pengembangan Bisnis dan Manajemen Kalla Institute (PPBM-KI) memperkuat pemahaman praktisi sumber daya manusia ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/1003404016.jpg",
-    "u": "https://www.antaranews.com/berita/5902851/ppbm-ki-perkuat-pemahaman-hr-terkait-regulasi-ketenagakerjaan",
-    "t": 1796575661000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Hermawi: Suasana kebatinan tujuh sekjen partai koalisi dukung Sugiono",
-    "c": "Sekretaris Jenderal Partai NasDem Hermawi Taslim memandang suasana kebatinan tujuh sekjen partai koalisi pemerintah ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/IMG_0845_still.jpg",
-    "u": "https://www.antaranews.com/berita/5902847/hermawi-suasana-kebatinan-tujuh-sekjen-partai-koalisi-dukung-sugiono",
-    "t": 1796575504000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Pelindo tawarkan lima proyek strategis ke investor global",
-    "c": "PT Pelabuhan Indonesia (Persero) atau Pelindo menawarkan lima proyek strategis kepelabuhanan dan kawasan komersial ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/1002025779.jpg",
-    "u": "https://www.antaranews.com/berita/5902843/pelindo-tawarkan-lima-proyek-strategis-ke-investor-global",
-    "t": 1796575472000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Maarten Paes tak kebobolan, Ajax Amsterdam hajar FC Utrecht 4-0",
-    "c": "Kiper tim nasional Indonesia Maarten Paes tidak kebobolan saat skuadnya Ajax Amsterdam menghajar FC Utrecht ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/1000096161.jpg",
-    "u": "https://www.antaranews.com/berita/5902835/maarten-paes-tak-kebobolan-ajax-amsterdam-hajar-fc-utrecht-4-0",
-    "t": 1796575418000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Kementan perkuat pembibitan benih setop impor bawang putih di 2029",
-    "c": "Kementerian Pertanian (Kementan) memperkuat pembibitan benih bawang putih nasional sebagai strategi meningkatkan ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/B21651A6-1ADC-488E-A6E3-1BA25B811D6D.jpeg",
-    "u": "https://www.antaranews.com/berita/5902831/kementan-perkuat-pembibitan-benih-setop-impor-bawang-putih-di-2029",
-    "t": 1796575138000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Indodax soroti kesiapan industri kripto pada dampak komputasi kuantum",
-    "c": "Pelaku perdagangan aset kripto dalam negeri menyoroti perlunya kesiapan industri kripto terhadap dampak teknologi ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/tantowil.jpg",
-    "u": "https://www.antaranews.com/berita/5902823/indodax-soroti-kesiapan-industri-kripto-pada-dampak-komputasi-kuantum",
-    "t": 1796574550000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Kemenhub perketat keselamatan armada kapal laut hadapi angkutan Nataru",
-    "c": "Kementerian Perhubungan (Kemenhub) memperketat pengawasan keselamatan armada kapal penumpang menjelang angkutan libur ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/06/D8EE5F60-4FDB-4DAC-A6F9-62C610DE6A6E.jpeg",
-    "u": "https://www.antaranews.com/berita/5902819/kemenhub-perketat-keselamatan-armada-kapal-laut-hadapi-angkutan-nataru",
-    "t": 1796574486000
-   },
-   {
-    "k": "nasional",
-    "s": "Antara",
-    "j": "Johan Kristoffersson juara FIA Rallycross World Cup Indonesia 2026",
-    "c": "ANTARA - Pembalap asal Swedia, Johan Kristoffersson berhasil meraih gelar juara FIA Rallycross World Cup Indonesia 2026 ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/12/AB_JOHAN-KRISTOFFERSSON-JUARA-FIA-RALLYCROSS-WORLD-CUP-INDONESIA-2026.jpg",
-    "u": "https://www.antaranews.com/video/5902811/johan-kristoffersson-juara-fia-rallycross-world-cup-indonesia-2026",
-    "t": 1796574368000
-   },
-   {
-    "k": "nasional",
-    "s": "DDTCNews",
-    "j": "OECD: Indonesia Perlu Genjot Produktivitas untuk Jadi Negara Maju",
-    "c": "OECD: Indonesia Perlu Genjot Produktivitas untuk Jadi Negara Maju DDTCNews",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbUtCSGFfWWd0ekpHUXNNN1F3ODl0eEN0YzdVOFZOeVVqZ0RjVlFxc01lcUlsc3RkcU1yZ1lVd1RJcERYWTc0eWNqdUpGS0dOZGxlYkFhd1J5THd4WW54WkJHdTc1WHpQTndHNVFESDJLWVAtcGszMDEzMWcyNGl4eHM4TlZ4VTFXSmI5Ym02ZTRIRVVGcEh2Q0V5THRteVVibXRKWm5zaWRKS28zTjVVbE5R?oc=5",
-    "t": 1795696200000
-   },
-   {
-    "k": "nasional",
-    "s": "beritanasionalupdate.com",
-    "j": "Survei INSS: Dukungan Tinggi untuk Soeharto Sebagai Pahlawan Nasional",
-    "c": "Survei INSS: Dukungan Tinggi untuk Soeharto Sebagai Pahlawan Nasional beritanasionalupdate.com",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPU2t2eWNSZWFjZ0JkcmhqTnl0dmtjVG1QUTFJMXA3bUxPZzF3Y0FoRE9TR1Bac05ySnJUODlzcFRRVmNxMV9CYjJVLWZZVDA5V1Zla1JEdDhDU240RF8teTJUNFVwdGN6bmNaWHlvNUc2VkYxX2s2bG5xbERpb2tmMUNzQzNqczdvWnhmbG1pX3JrNzVZc2hYcTFfWm9Ub3RFLXVGUENRVEtCdnRsY1h0U25YOXMxalY1RFFybFpDOGlPa0ItaTRWM1JPZElnSDJhTTlNVGJmYkhMRUhuczlxNG5B?oc=5",
-    "t": 1795420800000
-   },
-   {
-    "k": "nasional",
-    "s": "Majelis Ulama Indonesia",
-    "j": "Konferensi Muslimah Indonesia Bakal Rumuskan Agenda Strategis Nasional - MUI",
-    "c": "Konferensi Muslimah Indonesia Bakal Rumuskan Agenda Strategis Nasional MUI - Majelis Ulama Indonesia",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdjAzMU1TZXJLMkJReVRMdVZKZlZ3dGppNDNGR2xlQ2ZXU3B4Q2Y5ZVh3dHFGT3JERHhaRHBQRDAyTXZvZWdKdzM1ZzNUTXl4SGZzQ0pENEhsNjZmWEtYMlZJUjFsU28zQnkyMjV1dkVVVm5KenBtMlA0Z2pPbFVUcVdIZHFtaWtzZkRQYTZGYmtrOHg1Qk13UkRGQ3h5RFlNZlE?oc=5",
-    "t": 1795334400000
-   },
-   {
-    "k": "nasional",
-    "s": "Ortax",
-    "j": "IMF: Rasio Pajak Indonesia 11,8 Persen, Terendah di ASEAN",
-    "c": "IMF: Rasio Pajak Indonesia 11,8 Persen, Terendah di ASEAN Ortax",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83LXlqY2JFY1N2SWN6TllaUlV3Vk5sVTR6bjRhMmNoc1FQaWhKcUZjU3NtRndFR2dIZ2V5aDBJZDY0TF9UdHZUSHdvZG52c0sxYlZtdE9JNzNXcUZ3ektacHpEVTJmWXhINVA4aDlITkYwVzQ3OXIwRkp1UGN5QQ?oc=5",
-    "t": 1795075200000
-   },
-   {
-    "k": "nasional",
-    "s": "Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
-    "j": "Kebijakan Indonesia Tentukan Harga Minyak Sawit Dunia, Bursa Sawit Nasional Jadi PR Berikutnya",
-    "c": "Kebijakan Indonesia Tentukan Harga Minyak Sawit Dunia, Bursa Sawit Nasional Jadi PR Berikutnya Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOV0txT0NGWklFdElYU3lLTXBhTkJxTjRKUkd3R0FCLXp2dUZRNXByWUxrbkFNcDdxdnZ2UXhjOUp0cGR2MnA1dm5PWHV1MnRfaWE5WnR2TjhwRmZNX3FSUlBEcjhKVS1pRV9kM1JnV0FvdEdBRDdiOTdQSDRIZkgxaFNhRUR6aHNxaWM2dGtFTGxpMmsxWWh0UDMzU3Z3YmI5Y3VmLVRtLTZBUXVqU2VkalpVRjdQUC1ydFBQZGVn?oc=5",
-    "t": 1794988800000
-   },
-   {
-    "k": "nasional",
-    "s": "Tribratanews",
-    "j": "Polri Dalami Dugaan Penyelundupan Cip Nvidia Indonesia ke China",
-    "c": "Polri Dalami Dugaan Penyelundupan Cip Nvidia Indonesia ke China Tribratanews",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS1ExZkRJc2J5bmktS0xjSWRYM21XVXVyVmVTemhMeEpfcE10TlNGUmFrZW9PUmlUS0EtUjE4S2pzeFNNYWM2dU1nYjNuWE9fNkpGVDNkVlpkYmQxa01pTERGY2dKcXFnY2tCZXdVSjY5Um5OYzNSLXhZWXg2QmhMTHUyT2Rlbm9qREdYdEczekpXYkpjTkRzbXlGU2gxQmFPVmFrUUstWQ?oc=5",
-    "t": 1794902400000
-   },
-   {
-    "k": "nasional",
-    "s": "beritanasionalupdate.com",
-    "j": "Survei INSS: Dukungan Tinggi untuk Soeharto Sebagai Pahlawan Nasional",
-    "c": "Survei INSS: Dukungan Tinggi untuk Soeharto Sebagai Pahlawan Nasional beritanasionalupdate.com",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOU1cwSVZSV2JGREZjdkJyQTRyVXJhWmJZajZGQjNpS1dyVDJCaHBfbWE4enZfUm5pTUZFbk5jc1U4c2t6S29WNFlkYUpuSGxuTldvMXE3Q21HdC01MUxKdFVKTHZvbUdWaW9UempkTjNXSXR2RG90NVFwLTQ5LV9meWxDaVh2b2Z0cnN1b1VSVkFTRkQtM1FGV2ZreGhaanpCUHVIdC03eDJBMnEyNEQzZVp3eDFGU0ZEZVRxUEVzRFVRVG1GTV9YU2cwSUVvUEtzTk84dg?oc=5",
-    "t": 1794816000000
-   },
-   {
-    "k": "nasional",
-    "s": "Ortax",
-    "j": "Indonesia-Singapura Perkuat Pertukaran Data Pajak, Tutup Celah Underinvocing",
-    "c": "Indonesia-Singapura Perkuat Pertukaran Data Pajak, Tutup Celah Underinvocing Ortax",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNc1RtQnY4RmxXZ0hOSlZPTTN3dlFWdnlWcGtJLVluSWtaWGJ6RmN5cm5sY2UyLVFpcXBnTmkzWHQ3VUxZLWlfazBmV1E2ODFkMlp0QUxDQ3NzQUk5dEVzM0htNDlPaXpySGxCTHZqV0J1YTNyTWpsckFhZktRdGp4dm1WbTJ1VTJJSlYzRmE4LWNJbjFSLXdjbA?oc=5",
-    "t": 1794556800000
-   },
-   {
-    "k": "nasional",
-    "s": "Bappenas",
-    "j": "Talent Fest MTN 2026 Perkuat Ekosistem Talenta Nasional menuju Indonesia Emas 2045",
-    "c": "Talent Fest MTN 2026 Perkuat Ekosistem Talenta Nasional menuju Indonesia Emas 2045 Bappenas",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ3E4WlBUUUxLVHJkZUJKN1hWcld0RGZ2bTNsdDNSYzUxN1I0LTYzTURxVlpMc3FQeS1MYjNlcVc0LTJ3ZERCQWp5YVhnUDIwWF9ta19XbDNTODZ6OU9QNDVwVkpOS2Nxd2VzVHVjbUoyVnBDLWwtSmlNdldxRHdVOFJMQ1FCOHJheW5nNnhsN2tTT2dKOTVOREI3LUFHbWc5bTVDTUxHdnpnR0h3YUxiT3FKVFhaanh3MFUwNjNEZw?oc=5",
-    "t": 1794384000000
-   },
-   {
-    "k": "nasional",
-    "s": "DDTCNews",
-    "j": "Indonesia Resmi Teken GIR MCAA, Pertukaran Data GloBE Mulai 2027",
-    "c": "Indonesia Resmi Teken GIR MCAA, Pertukaran Data GloBE Mulai 2027 DDTCNews",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYjh6X3RpZngxWjNNU0NYdVNCWXlwcXJZRTNkREJsTUx0TmkzSmhXNTZkdUlIY1FYMFdiY3lGaFFxLTBmZEcyTC1Gb1ktdl9CMzY5M251NkxYbGlhYnlwWTV3SDJ3b2dJMi1ONHFDeTVydDMzSGhESHpoa1FoQzdrUkw0bkxqUlNzdzAwTWFFdUppNUVwS1hRaFFtVHZGNVlmRWszZlF5QWFXbmgzQzg1bQ?oc=5",
-    "t": 1793343600000
-   },
-   {
-    "k": "nasional",
-    "s": "Dinas Kelautan dan Perikanan Aceh",
-    "j": "Selamat Memperingati Hari Tentara Nasional Indonesia!",
-    "c": "Selamat Memperingati Hari Tentara Nasional Indonesia! Dinas Kelautan dan Perikanan Aceh",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMnhoYTR1eDVFSVkyaUp5RGt0eDgxazViX2Z6UzJFcVhFYkIwNk1NS0hnQkFTNEc2aWkyQzNoYkhROFBZQm90Vy1lamFBYl91QzZjQzUxVzJ0NTRuZlZoTS1YMG1MZWdHUGRIM0hNSDNHSjZpUjhHS0NiSWk3SEdETkh6VzI4Y0NCNjlLWFAxMzd1R051ZW52VGtJaVNZVnk4Y0E?oc=5",
-    "t": 1791183600000
-   },
-   {
-    "k": "nasional",
-    "s": "Pemerintah Kota Depok",
-    "j": "Rayakan Hari Komedi Nasional, Pelawak Tanah Air Sukses Hibur Warga di CFD Depok",
-    "c": "Rayakan Hari Komedi Nasional, Pelawak Tanah Air Sukses Hibur Warga di CFD Depok Pemerintah Kota Depok",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPclhGRjlSR3c5NDF6VzRRUVFYLWNnQXljNFB0SHVmeUV4YmtIdU41NFFnQUN3eGFDcEVSVTFVWlFhQWxGbkJVcFZXOXJNWkg0X21UOHQwRm1aX2RlQ29KUGZqMnhWX2lnMUVKUHdxOTNBdW1LSDVkMnNoeDJwYzlDb2Ffdkw0eS04dEpmVHBJMjRwd18xSW9qWmZ1RWFfNmZpSVREcHROaVc?oc=5",
-    "t": 1790497585000
-   }
-  ],
-  "ekonomi": [
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "BUK Migas, Ekosistem Korporasi, dan Hakikat Penguasaan Negara",
-    "c": "RUU Migas yang baru diharapkan menjawab tantangan global dan lokal dalam pengelolaan sumber daya migas.",
-    "f": "https://awsimages.detik.net.id/visual/2020/04/09/f5b52d68-600b-4fcb-a3d1-8d08e29eb059_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/opini/20261206231438-14-791524/buk-migas-ekosistem-korporasi-dan-hakikat-penguasaan-negara",
-    "t": 1796574532000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Agrinas Jaladri Bakal Serap Ikan Kampung Nelayan Merah Putih",
-    "c": "Menkop Ferry Juliantono menyampaikan PT Agrinas Jaladri Nusantara (Persero) akan bertindak sebagai penyerap hasil tangkapan dari Kampung Nelayan Merah Putih.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/05/02/kkp-rampungkan-pembangunan-65-kampung-nelayan-merah-putih-tahap-i-1777701458200_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785761/agrinas-jaladri-bakal-serap-ikan-kampung-nelayan-merah-putih",
-    "t": 1796569243000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Politik Israel Masih Runyem, Pengganti Netanyahu Sibuk Cari-Cari Ini",
-    "c": "Ini dia kabar terbaru politik Israel yang makin runyem.",
-    "f": "https://awsimages.detik.net.id/visual/2026/10/28/pemilihan-umum-israel-yang-digelar-di-tengah-situasi-perang-berakhir-tanpa-pemenang-yang-jelas-berdasarkan-hasil-hitung-cepat--1793149823256_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/news/20261206162515-4-791494/politik-israel-masih-runyem-pengganti-netanyahu-sibuk-cari-cari-ini",
-    "t": 1796569200000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Jepang Pangkas 10.000 Personel Angkatan Darat, Beralih ke AI dan Drone",
-    "c": "Kementerian Pertahanan Jepang rencanakan pemangkasan 10.000 personel GSDF dalam 10 tahun akibat kekurangan tenaga. Fokus pada teknologi dan anggaran pertahanan.",
-    "f": "https://awsimages.detik.net.id/visual/2022/11/07/ilustrasi-bendera-jepang_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/research/20261206133815-128-791475/jepang-pangkas-10000-personel-angkatan-darat-beralih-ke-ai-dan-drone",
-    "t": 1796568300000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Putin Pamer Kapal Nuklir Raksasa Pemecah Es, Ini Penampakannya",
-    "c": "Presiden Rusia Vladimir Putin menyaksikan langsung peluncuran kapal pemecah es bertenaga nuklir bernama Leningrad.",
-    "f": "https://awsimages.detik.net.id/visual/2026/12/06/presiden-rusia-vladimir-putin-menyaksikan-langsung-peluncuran-kapal-pemecah-es-bertenaga-nuklir-bernama-leningrad-di-galangan--1796545119939_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/news/20261206152124-7-791484/putin-pamer-kapal-nuklir-raksasa-pemecah-es-ini-penampakannya",
-    "t": 1796567400000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Ini Kabar Terbaru Proyek KRL Surabaya-Sidoarjo",
-    "c": "Proyek Surabaya Regional Railway Line (SRRL) bertujuan meningkatkan transportasi massal. Ini bocoran terbarunya.",
-    "f": "https://awsimages.detik.net.id/visual/2026/02/03/commuter-line-melintas-di-kawasan-stasiun-manggarai-jakarta-selasa-322026-cnbc-iindonesiamuhammad-sabki-1770117196549_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/news/20261206123413-4-791466/ini-kabar-terbaru-proyek-krl-surabaya-sidoarjo",
-    "t": 1796566500000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Terungkap! Ini Penyebab Kopdes Merah Putih Dibangun di Gunung-Pinggir Tambak",
-    "c": "Pembangunan fisik serta operasional Koperasi Desa/Kelurahan Merah Putih (KDKMP) terus dipercepat.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/07/06/lokasi-kopdes-merah-putih-di-atas-gunungmasigit-1783335021447_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785736/terungkap-ini-penyebab-kopdes-merah-putih-dibangun-di-gunung-pinggir-tambak",
-    "t": 1796565659000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Muka Air Danau Toba Rata-rata Turun 2,6 Cm/Tahun, Ada Fenomena Apa?",
-    "c": "Penurunan muka air Danau Toba mencapai 1,6 meter dalam sembilan bulan. Ini biang keroknya.",
-    "f": "https://awsimages.detik.net.id/visual/2024/05/18/danau-toba-dok-kementerian-pupr_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/tech/20261206165931-37-791498/muka-air-danau-toba-rata-rata-turun-26-cm-tahun-ada-fenomena-apa",
-    "t": 1796565600000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "BRI 23 Tahun di Pasar Modal, Dirut: Terus Perkuat Fundamental Bisnis",
-    "c": "PT BRI merayakan HUT ke-131 dengan tema 'Tumbuh Berkelanjutan, Memajukan Negeri', menegaskan komitmen untuk pertumbuhan bisnis dan kontribusi ekonomi nasional.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/bri-1796565351378_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/bursa-dan-valas/d-8786149/bri-23-tahun-di-pasar-modal-dirut-terus-perkuat-fundamental-bisnis",
-    "t": 1796565370000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Bank-Bank RI Ini Terdepak dari BEI, Terbaru Akan Menyusul SMBC",
-    "c": "PT Bank SMBC Indonesia berencana delisting dari BEI dan go private setelah evaluasi kondisi saham. Ini menambah daftar bank yang meninggalkan pasar modal.",
-    "f": "https://awsimages.detik.net.id/visual/2018/01/03/d133d53d-3acf-4fbb-8d6e-921e4ea3dac0_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/market/20261206164523-17-791496/bank-bank-ri-ini-terdepak-dari-bei-terbaru-akan-menyusul-smbc",
-    "t": 1796564723000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Pemerintah Perketat Depot Air Minum Isi Ulang, Ada Apa?",
-    "c": "Pemerintah perketat pengawasan Depot Air Minum Isi Ulang. Ini alasannya.",
-    "f": "https://awsimages.detik.net.id/visual/2025/10/28/pekerja-mengisi-air-isi-ulang-galon-di-kawasan-depok-jawa-barat-selasa-28102025-1761648330426_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/lifestyle/20261206174719-33-791499/pemerintah-perketat-depot-air-minum-isi-ulang-ada-apa",
-    "t": 1796563800000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Jangan Kaget! Ini Ramalan Harga Emas Tahun Depan",
-    "c": "Pasar emas global mengalami pergeseran, dengan investor swasta dan lembaga keuangan berperan besar. Prospek 2027 harga emas begini.",
-    "f": "https://awsimages.detik.net.id/visual/2025/02/19/pt-freeport-indonesia-memproduksi-emas-batangan-dengan-kemurnian-9999-dari-fasilitas-precious-metal-refinery-pmr-di-gresik-jaw-1739951462721_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/market/20261206165052-17-791497/jangan-kaget-ini-ramalan-harga-emas-tahun-depan",
-    "t": 1796562900000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Penampakan Pasar Singosari di Malang Ambruk, 2 Orang Meninggal Dunia",
-    "c": "Upaya pencarian korban ambruknya bangunan Pasar Singosari, Kabupaten Malang, membuahkan hasil. Tim SAR gabungan berhasil menemukan dua korban.",
-    "f": "https://awsimages.detik.net.id/visual/2026/12/06/upaya-pencarian-korban-ambruknya-bangunan-pasar-singosari-kabupaten-malang-membuahkan-hasil-tim-sar-gabungan-berhasil-menemuka-1796561834965_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/news/20261206195719-7-791504/penampakan-pasar-singosari-di-malang-ambruk-2-orang-meninggal-dunia",
-    "t": 1796562717000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Penyandang Disabilitas Kini Cuma Bayar Rp 2.000 Naik KRL Jabodetabek",
-    "c": "Tarif khusus mulai berlaku sejak 3 Desember 2026 lalu, atau bertepatan dengan Hari Disabilitas Internasional.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/12/01/gapeka-2026-berlaku-frekuensi-dan-kapasitas-krl-bertambah-1796113223700_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785813/penyandang-disabilitas-kini-cuma-bayar-rp-2-000-naik-krl-jabodetabek",
-    "t": 1796562042000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Muncul Fenomena Gen Z RI Ramai-Ramai Pilih Tunda Menikah, Ada Apa?",
-    "c": "Jumlah penduduk Indonesia yang belum menikah mencapai 132,84 juta. Generasi muda kini tunda menikah. Ada apa?",
-    "f": "https://awsimages.detik.net.id/visual/2026/07/17/sepasang-calon-pengantin-azril-24-tahun-dan-julia-23-tahun-menjalani-prosesi-akad-nikah-di-kua-tebet-jakarta-jumat-1772026-1784267243273_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/lifestyle/20261206154219-33-791483/muncul-fenomena-gen-z-ri-ramai-ramai-pilih-tunda-menikah-ada-apa",
-    "t": 1796562000000
-   },
-   {
-    "k": "ekonomi",
-    "s": "CNBC Indonesia",
-    "j": "Bak Kacang Goreng, Mobil Bekas Ini Dicari-cari dan Dibeli Warga RI",
-    "c": "Pedagang mobil bekas di WTC Mangga Dua Jakarta mengungkapkan banyak mobil bekas yang masih laris manis dibeli warga RI. Apa saja?",
-    "f": "https://awsimages.detik.net.id/visual/2026/12/04/sejumlah-mobil-bekas-berjejer-di-wtc-mangga-dua-jumat-4122026-1796373438541_169.jpeg?w=1200&q=90",
-    "u": "https://www.cnbcindonesia.com/news/20261206115339-4-791454/bak-kacang-goreng-mobil-bekas-ini-dicari-cari-dan-dibeli-warga-ri",
-    "t": 1796561100000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "31.500 Kopdes Merah Putih Rampung Dibangun, 6.700 Sudah Beroperasi",
-    "c": "PT Agrinas Pangan Nusantara menyampaikan progres pembangunan fisik, gerai dan alat kelengkapan Koperasi Desa/Kelurahan Merah Putih (KDKMP).",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/11/24/target-pengoperasian-kopdes-merah-putih-1795514703372_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785582/31-500-kopdes-merah-putih-rampung-dibangun-6-700-sudah-beroperasi",
-    "t": 1796558447000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Lansia Bisa Tetap Produktif di Masa Pensiun, Begini Caranya",
-    "c": "Lansia tetap bisa produktif di masa pensiun.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2024/07/22/ilustrasi-dana-pensiun_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8786053/lansia-bisa-tetap-produktif-di-masa-pensiun-begini-caranya",
-    "t": 1796557798000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Langgar Aturan Pasar Modal, 5 Emiten Didenda OJK",
-    "c": "Hal tersebut tertuang dalam Pengumuman Nomor PENG-10/PM.2/2026.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2016/12/30/ed5ec33a-5357-40f8-8f66-6713c06687ea_169.jpg?w=360&q=90",
-    "u": "https://finance.detik.com/bursa-dan-valas/d-8785989/langgar-aturan-pasar-modal-5-emiten-didenda-ojk",
-    "t": 1796557088000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "KAI Tambah Perjalanan KRL Usai Penumpang Numpuk Imbas Jadwal Baru",
-    "c": "PT Kereta Api Indonesia (KAI) menyiapkan sejumlah langkah agar penumpukan penumpang KRL Jabodetabek imbas impelementasi Gapeka 2026 bisa berkurang.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/12/02/imbas-gapeka-penumpang-tumplek-blek-di-stasiun-tanah-abang-1796212453508_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/infrastruktur/d-8785461/kai-tambah-perjalanan-krl-usai-penumpang-numpuk-imbas-jadwal-baru",
-    "t": 1796554857000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Cek! Ini 22 Instansi yang Diserbu Pelamar CPNS 2026",
-    "c": "Sebanyak 570.546 orang telah mendaftar dalam seleksi Calon Pegawai Negeri Sipil (CPNS) 2026.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/06/18/ilustrasi-cpns-2026-1781752545695_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/cpns/d-8785448/cek-ini-22-instansi-yang-diserbu-pelamar-cpns-2026",
-    "t": 1796551243000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Produsen Tahu-Tempe Mau Mogok, Apa Solusinya?",
-    "c": "Perajin tahu dan tempe berencana menggelar aksi mogok karena harga kedelai yang melonjak di pasar.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/06/05/dolar-tembus-rp18000-perajin-tempe-terjepit-kenaikan-biaya-produksi-1780639183978_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785902/produsen-tahu-tempe-mau-mogok-apa-solusinya",
-    "t": 1796551007000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Bendungan Randugunting, Sumber Air bagi Ratusan Hektare Sawah",
-    "c": "Bendungan Randugunting di Blora memiliki kapasitas tampung 14,4 juta meter kubik air untuk mendukung irigasi dan konservasi.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/12/05/bendungan-randugunting-di-blora-1796480823723.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/foto-bisnis/d-8784944/bendungan-randugunting-sumber-air-bagi-ratusan-hektare-sawah",
-    "t": 1796549412000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Detik Finance",
-    "j": "Pelindo Tawarkan Peluang Kemitraan Strategis di New Asia Forum 2026",
-    "c": "Pelindo memperkenalkan sejumlah peluang kemitraan strategis kepada investor dan pelaku usaha internasional dalam ajang New Asia Forum (NAF) 2026.",
-    "f": "https://akcdn.detik.net.id/community/media/visual/2026/12/06/pelindo-1796548221042_169.jpeg?w=360&q=90",
-    "u": "https://finance.detik.com/berita-ekonomi-bisnis/d-8785821/pelindo-tawarkan-peluang-kemitraan-strategis-di-new-asia-forum-2026",
-    "t": 1796548245000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Mau beli sepeda listrik bekas? Cek 10 hal ini sebelum transaksi",
-    "c": "Sepeda listrik menjadi salah satu pilihan kendaraan praktis untuk menunjang aktivitas sehari-hari. Selain tidak ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/03/31/sarana-bermain-untuk-mendukung-pp-tunas-2764401.jpg",
-    "u": "https://otomotif.antaranews.com/berita/5901603/mau-beli-sepeda-listrik-bekas-cek-10-hal-ini-sebelum-transaksi",
-    "t": 1796515558000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Mau beli motor listrik bekas? Periksa 8 hal ini sebelum deal",
-    "c": "Membeli motor listrik bekas bisa menjadi alternatif bagi masyarakat yang ingin memiliki kendaraan ramah lingkungan ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/11/13/Festival-kendaraan-listrik-di-Malang-131126-abs-3.jpg",
-    "u": "https://otomotif.antaranews.com/berita/5895775/mau-beli-motor-listrik-bekas-periksa-8-hal-ini-sebelum-deal",
-    "t": 1796277726000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Cara menggunakan gear sepeda dengan benar saat menghadapi tanjakan",
-    "c": "Menghadapi tanjakan menjadi salah satu tantangan bagi pesepeda, terutama bagi pemula. Selain membutuhkan tenaga lebih ...",
-    "f": "https://img.antaranews.com/cache/800x533/2020/09/22/WhatsApp-Image-2020-09-22-at-15.28.06.jpeg",
-    "u": "https://otomotif.antaranews.com/berita/5890263/cara-menggunakan-gear-sepeda-dengan-benar-saat-menghadapi-tanjakan",
-    "t": 1796107740000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Apa perbedaan sepeda road bike, mountain bike, dan gravel bike?",
-    "c": "Bersepeda menjadi salah satu aktivitas olahraga sekaligus hobi yang banyak diminati. Namun, sebelum membeli sepeda, ada ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/11/27/lomba-balap-sepeda-piala-gubernur-malut-jaring-atlet-potensial-2916223.jpg",
-    "u": "https://otomotif.antaranews.com/berita/5890215/apa-perbedaan-sepeda-road-bike-mountain-bike-dan-gravel-bike",
-    "t": 1796106801000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "OJK: Reformasi pasar modal komitmen jangka panjang untuk jaga \"trust\"",
-    "c": "Otoritas Jasa Keuangan (OJK) menyatakan reformasi pasar modal Indonesia tidak semata-mata untuk menjawab tuntutan ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/11/26/WhatsApp-Image-2026-11-26-at-13.46.57.jpg",
-    "u": "https://www.antaranews.com/berita/5879795/ojk-reformasi-pasar-modal-komitmen-jangka-panjang-untuk-jaga-trust",
-    "t": 1795677934000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "ATM tidak bisa digunakan padahal saldo ada? Ini 9 penyebabnya",
-    "c": "Kartu ATM yang tidak bisa digunakan meskipun saldo rekening masih tersedia sering kali membuat nasabah kebingungan. ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/11/06/pangsa-pasar-perbankan-syariah-meningkat-2900987.jpg",
-    "u": "https://www.antaranews.com/berita/5869211/atm-tidak-bisa-digunakan-padahal-saldo-ada-ini-9-penyebabnya",
-    "t": 1795236879000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Persaingan otomotif di RI makin ketat, Ford fokus pada segmen khusus",
-    "c": "Di tengah persaingan pasar otomotif Indonesia yang semakin ketat seiring bertambahnya merek kendaraan baru, terutama ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/11/18/IMG_5048.JPG.jpeg",
-    "u": "https://otomotif.antaranews.com/berita/5862387/persaingan-otomotif-di-ri-makin-ketat-ford-fokus-pada-segmen-khusus",
-    "t": 1794991257000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Cara mencairkan BSU Rp900 ribu lewat rekening bank",
-    "c": "Bantuan Subsidi Upah (BSU) menjadi salah satu bantuan pemerintah yang banyak dicari pekerja untuk membantu memenuhi ...",
-    "f": "https://img.antaranews.com/cache/800x533/2025/08/04/BRI.jpg",
-    "u": "https://www.antaranews.com/berita/5855203/cara-mencairkan-bsu-rp900-ribu-lewat-rekening-bank",
-    "t": 1794714659000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Cek BSU 2026 pakai NIK KTP, apakah status penerima sudah dibuka?",
-    "c": "Pemerintah kembali menyalurkan Bantuan Subsidi Upah (BSU) 2026 untuk membantu pekerja dan buruh memenuhi kebutuhan ...",
-    "f": "https://img.antaranews.com/cache/800x533/2025/08/05/IMG_20250805_215045.jpg",
-    "u": "https://www.antaranews.com/berita/5855051/cek-bsu-2026-pakai-nik-ktp-apakah-status-penerima-sudah-dibuka",
-    "t": 1794710076000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Penyebab rem motor berbunyi saat digunakan dan cara mengatasinya",
-    "c": "Rem merupakan salah satu komponen penting pada sepeda motor karena berfungsi memperlambat laju kendaraan hingga ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/03/06/jasa-servis-motor-jelang-mudik-lebaran-2745715.jpg",
-    "u": "https://otomotif.antaranews.com/berita/5853855/penyebab-rem-motor-berbunyi-saat-digunakan-dan-cara-mengatasinya",
-    "t": 1794641056000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "9 cara merawat aki motor agar tidak cepat soak",
-    "c": "Aki merupakan salah satu komponen penting pada sepeda motor karena berfungsi menyimpan dan menyuplai energi listrik ...",
-    "f": "https://img.antaranews.com/cache/800x533/2020/05/11/AHM_AkiMotor.02.jpg",
-    "u": "https://otomotif.antaranews.com/berita/5853847/9-cara-merawat-aki-motor-agar-tidak-cepat-soak",
-    "t": 1794640904000
-   },
-   {
-    "k": "ekonomi",
-    "s": "Antara",
-    "j": "Ban mobil kurang angin? Kenali 7 gejala ini sebelum terlambat",
-    "c": "Tekanan angin ban menjadi salah satu hal penting yang perlu diperhatikan pemilik mobil. Meski terlihat sepele, ban yang ...",
-    "f": "https://img.antaranews.com/cache/800x533/2026/03/06/penerapan-digital-traffic-counting-saat-arus-mudik-lebaran-2745515.jpg",
-    "u": "https://otomotif.antaranews.com/berita/5850739/ban-mobil-kurang-angin-kenali-7-gejala-ini-sebelum-terlambat",
-    "t": 1794530650000
-   }
-  ],
-  "daerah": [
-   {
-    "k": "daerah",
-    "s": "Berita Cilegon",
-    "j": "Hadiri Apel Akbar Satlinmas di Provinsi Banten, Wali Kota Cilegon Robinsar Berpesan Linmas Aktif Lindungi Masyarakat :: Berita Cilegon",
-    "c": "Hadiri Apel Akbar Satlinmas di Provinsi Banten, Wali Kota Cilegon Robinsar Berpesan Linmas Aktif Lindungi Masyarakat :: Berita Cilegon Berita Cilegon",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUm0xVXFqNFFqNjM3cTlXamhCQVpiNXZBbHNrZER1eXNha204d3Q2YW9qamxGTFRGaFNKMFppY3gyNnRCaXdEOHk2NHJRUzVGNFlSOG9YZlJndno4X3FiTnMtMmJXbjJJMlJET2ZKc3laSGRqMXJFWURjUkJFci1Jei1oU2U1UDFqVjZnbkxObmJGeWNVY2c0SkhocThPZWV4aGZFU0tLOHFJY0JUNnE0OHI2Rk8xTkQ5TDBGczFjR29jdzI2NGdOVVIybVhlSjZINHlKa1ZBYm5wdXhKendjXzBJVGtCeklvcmZPLVR5QVd6NEtPRnRld2dOZk8?oc=5",
-    "t": 1796577160000
-   },
-   {
-    "k": "daerah",
-    "s": "Pemerintah Provinsi Banten",
-    "j": "Dorong Produktivitas Pangan, Gubernur Banten Serahkan 269 Alsintan untuk Kelompok Tani",
-    "c": "Dorong Produktivitas Pangan, Gubernur Banten Serahkan 269 Alsintan untuk Kelompok Tani Pemerintah Provinsi Banten",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSjRDVFR3X0VFWkxReUM0R1B0US1SSmZQSG1oQXNyaU1FZERpWlJLWFd0UE5GTU4zcW00RTUwY0JSWXJQVW16VzhrMW9BVmo2ZU8wNVlIYnhxUkd4cVRjMHB1VTZoRjRpYzNNcDRDMFhmQjV4d1d0UjlENUgzR1pnNGNLSlVZSXBQRVBLMS1qUU9hX1pQNVQ1a3BLMk5jck5rdWVxQ2N4OHdCNTVHNTBYSDdEeXdrQ2c?oc=5",
-    "t": 1796575422000
-   },
-   {
-    "k": "daerah",
-    "s": "Pemerintah Provinsi Banten",
-    "j": "Pemprov Banten Salurkan 269 Alsintan Senilai Lebih dari Rp10 Miliar untuk Petani | Banten Sepekan",
-    "c": "Pemprov Banten Salurkan 269 Alsintan Senilai Lebih dari Rp10 Miliar untuk Petani | Banten Sepekan Pemerintah Provinsi Banten",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLXZlZjFLc0FjdWstNHVxS3V0LWE5M0tlQ0VBUmdCU1FCekFZVzAzdXp4OXR3NDNfc2NqdDRqakhzUWxoYU1fZ21fWjdqUi1FQ0xUYW5UTjBqMWtHNFJ3cjNrdGc2N0V5TVI0U2ttRnFlUGVLenhoNlJQRnczVEJWR0FyckwzTUFSbWdqMlEtZF9zd0lTMzlQMVUxUG1pWl9zYlAtTzIwZjhwZElSVkptUmhvdEZuSXZtckp5dWVIeW0wQkll?oc=5",
-    "t": 1796574780000
-   },
-   {
-    "k": "daerah",
-    "s": "Tribratanews Polda Lampung",
-    "j": "Polda Lampung Kerahkan 2.553 Personel Amankan Pleno Kongres HMI, Polisi Siaga Ketat di Luar Ruang Sidang",
-    "c": "Polda Lampung Kerahkan 2.553 Personel Amankan Pleno Kongres HMI, Polisi Siaga Ketat di Luar Ruang Sidang Tribratanews Polda Lampung",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNREV3c1MtNFpVRGZPelFuc2pjQ05zVENHbXBIbXFzaGx6T0puZm1UQ3dQQlkzZldXOGRTUWlRdkpIcFY3TEhJNVhCMjVybEw2UzJVUGxUQ0k5bTlwaFVld2x0cjVRZ1J2MzN6UGhDNXVLUTVCWFZobmFWOExFekoza0stVzJjaHg4NEVXbGJkeFplUlAwRUptS0ZlV25ZZUk3RHd0SENHRzRwQl9KVGlxYTZRWUUxdkpad09MZ29acWpOb1NKTngwc01qU2tMWVBfY0w3dlMxWTlOZG9VYmVxTjBmdWFCZ2lHRzVJZA?oc=5",
-    "t": 1796568086000
-   },
-   {
-    "k": "daerah",
-    "s": "ANTARA News Banten",
-    "j": "Dua jembatan perintis Garuda dibangun untuk buka akses warga Serang",
-    "c": "Dua jembatan perintis Garuda dibangun untuk buka akses warga Serang ANTARA News Banten",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamUtUFEwc2JxU3VkNl9QbE8wV0N6YVUySTlBQmNuTEpQVjJHbVJZZlowQWtEdjBhempvM2RjeUhQWWVTd0p3aU5pTnNRNkZUcG4xQnRIRWV0eWpYM0RGMW5TbXZ6VHByVTBuWWh4VkUzR05CNG5ldk44ZXRJRWNhd0JvQVVlTm9TaUJiOUV1bUJVS1kyanhYMlJPQm9KbUUyVG5JSFk2RTNOU0d2VWE3ONIBtgFBVV95cUxPOWNPMV95YV9ya3B2MTR5bGo2YUtwTDZQaWQ4cmc2VG1IWHNFeFRabU81cUxnX2RaRlpkMmMtXzJuajRSSHFTdEh3UDRYQUtKWjdNd2lqbllJb0I5YXY1bzR5WFhNVjI4Wl92Q0N5ZUJEZ2lTbWZ3TG5vcDZkdE5kcG1kQmNJUlhyNmxyOTNnYjN4VEp6WkxPZ3IxNm55SGZEcll4ZUM2NHJwcXY2U01LczNDdy1jZw?oc=5",
-    "t": 1796567692000
-   },
-   {
-    "k": "daerah",
-    "s": "ANTARA News Banten",
-    "j": "Pemprov fasilitasi pemulangan warga Banten yang terdampak konflik Papua",
-    "c": "Pemprov fasilitasi pemulangan warga Banten yang terdampak konflik Papua ANTARA News Banten",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNEJ4M0RWT0VDWUdrSUxtelBoRXp1UFR3X1NZS1FrckNETXcwZF9VeFlhVVJhWk9RWmNQbWROel9wSE50N1pjUUhQLW5ERzF6T2VPTzdmS0F0bVRQSDd2b19jdTFWc0RVZDlrcTFpMzhtcHVDUllwaVlwdWd5Q1NJUFpaZGdJX1R4dVlHRENMd3ZJeW02ZXJmS0xzcGpSNTR3RUFxamNyTVRjbFZMRWVhdWhhdEZEZ9IBuwFBVV95cUxOYXRxa24yTVBwb2daSUdUT3hVMjRRZ0VwenhpdGxGeE5LMTVpVGxwR1hYalpxa1Z5Q1B3aTc5T0xxTG03Yk9ydVdJX0hxQUhRbXN2QjVwd1l0Zmh2aGI0eHZiYmxUcnJoVnVTWmNTaGg2M2RhNU5PanZRdkROZ3B2S3hkZE80OGlvaHhKRWM1dEM4a3dnbzlQNmQ0ekgzTFB4aUhhUmFJMXdBM1cwaEFfbXVLa0laOEZ5UVVN?oc=5",
-    "t": 1796564558000
-   },
-   {
-    "k": "daerah",
-    "s": "Warta Tangerang",
-    "j": "Pemprov Banten Fasilitasi Kepulangan 25 Warga Serang yang Terjebak Kerusuhan Papua",
-    "c": "Pemprov Banten Fasilitasi Kepulangan 25 Warga Serang yang Terjebak Kerusuhan Papua Warta Tangerang",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN2FjMDFfVkdXTjZDU2V1UF91UUxSVWgxQVRDSVdNckR0VDIzQWRVbldrU2Y1bHoyV3UtalNycWUyT3V1SzA3U2JZN3hTeWQyUFQ1Um50bUdfa09OM1ZsVk9qLWExa2RlT0Q0dENjczlQTFpOTGlpUFlZZUIyVjdRS2hWUFRlYzdSRGttcXk1UXBZRnJoWjEwQUtXbEpnekRabWxheUFYc1F2MldRQ2Jz?oc=5",
-    "t": 1796558222000
-   },
-   {
-    "k": "daerah",
-    "s": "Radar Lampung",
-    "j": "415 Kebakaran Kepung Bandar Lampung hingga Awal Desember, Bakar Sampah Paling Bikin Waswas - radarlampung.disway.id",
-    "c": "415 Kebakaran Kepung Bandar Lampung hingga Awal Desember, Bakar Sampah Paling Bikin Waswas - radarlampung.disway.id Radar Lampung",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQVXNpbjB0RDNmRHZfSUlkSUc4WVhaM0tqdjJsSHppR3M4TjVLYXphYWg4M0RSbWh2TWk1UHZkS0JmVDNzOEd5aVpBLXEyMmQ4LWVvejFuanB1clFaVTk5Sm5VYzY5WGRZSUZVVXEzUXdVY216S1A0T3BFMFRybVhhTnlfcFRoTi01SG8zN0lkSnBFcmxfVHJwMG1nYmxvZURhY0I0WUptNWw4NmRUV0F0ZHpwTHV1cTJRdDNvcG5OMUMzbnJObWZnWGJJcmRJNi1UbWl3MHVhVEdaQVdWWFBQeNIBywFBVV95cUxNX2hpLTBwRkN1RHdKVTAyeXU3SDhSZFdUdTRBUThvRVpNci1YY0xxNzhOQVZpbktaMll1akxucUZBZTJZSExENkZ1RW1icXdwR0M0SU9BY3Ntc2txREZjcnJCejF3ZWpqMmJfeExZWkQyVkRmUUduM0U1WExTSERpS3Q3eVc1OWpUX2F1dmZsVUdVdEJpcVhmSWxRcDVlSFBkNi10VGVlZTJNR3YyWTNkeHIzTFgtLVk4U3Y0Vmx6Y2Q1eTk4R2VtQUtINA?oc=5",
-    "t": 1796556840000
-   },
-   {
-    "k": "daerah",
-    "s": "Radar Lampung",
-    "j": "Bandar Lampung Raih Kota Sangat Inovatif di IGA 2026, Eva Dwiana: Layanan Harus Bermanfaat bagi Warga - radarlampung.disway.id",
-    "c": "Bandar Lampung Raih Kota Sangat Inovatif di IGA 2026, Eva Dwiana: Layanan Harus Bermanfaat bagi Warga - radarlampung.disway.id Radar Lampung",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRXZmOG1tVmR1TUs1aUZKMFN1M2NIbWc0R3VNNFhJR3hEQXBGYURKTnhHMVh4UFFkUFdiMnJLOVVmY1d6eHRKd0MyTEJvM3lyblg0NWpDZUtFLXNOal9tZ2ZYMEVZU2tLQ2k5SDE3ZUxYOWRQeFR1RE1Gem80dDZtTWViZ1RXRjVwSk1NcXNSQWZ1VGhULUp5YU81ejNCTTdqZGtSSzZYNnNjM0tzUzBSWmxlZFV4YTZvN093amdHWFJDX3EyYU9LSGVraWdIdV9GMElvTlFMRkpwN29iMDVmUHNPQW9FREE4UzZadEN30gHYAUFVX3lxTE80bnVaTlZsN0lkb1FYeU9TMDkya1pucktpZUZid25IT1pFa3R1N1NpRzQ3NUpYZEYtWFlLeHBlNlZGbEpuT1h3VE12ZVltX19DZHd6WUhFX2Ric2t1RVJncHFkQW52TjR0V29QUEEwTzZrUjR3RVlOZTl0aUQ1b2dfTGFWVDJQME5aTzFEUkVQdFdxLThTWEtZX1VjODIwSFJSY0tKQ3hxUDlFYkZ6UzA2amw3eUxYVWZWdDJfaUFLRVM0ZmJMeThVUWhjeEdiZGM5VnpkUHhPdQ?oc=5",
-    "t": 1796556780000
-   },
-   {
-    "k": "daerah",
-    "s": "detikcom",
-    "j": "Viral Akun Kemenag di Lampung Unggah Foto Artis Porno, Pegawai Diperiksa",
-    "c": "Viral Akun Kemenag di Lampung Unggah Foto Artis Porno, Pegawai Diperiksa detikcom",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd29OYURMTDJ5MVNVMml5VmJUNi1ndWJjY0pxNVdpUWRWMWNaLTVKdWx4dGtnWXRrTjNvZXVraEZMNlNPM1g1UXhvaF84di1BdnlwVlgzWFFDSFp2VG11Vzd3ZUZQelp6Tk85N0wzOTM2MjVCRmtpYmxPNkV2MVVTYkl3RVlkQktPUzhTMHVZX0dNZ3ZPSnd5NWRyYWhwM0RYeWFRRlpveUx6cFRRdnVCYVdRUDFMY1nSAbwBQVVfeXFMTzlMSzBzSmxCREJKVUNFcXlwSzk4aTdka3BaRzlPb1VMeWlBRnQtZ2J1SXd1S1BpSmxhc1NzVHFrSThpVTliN3o4R3NSdGc3MUVpSUJFQ0w3anlvY2I3VDdnNllnQWFreGl4cl9KeUY5VzRxbW10akNrZVhMSndPTDZfWGpwd0FXMjlsSUFnU3Q2UC1jUjBwZ1k3OGxDYnpaX21XU3g5SS00T0g1UEF6VnRHeWJibTBsd00ybXQ?oc=5",
-    "t": 1796553048000
-   },
-   {
-    "k": "daerah",
-    "s": "Lampungpro",
-    "j": "Yonif TP 943 DPC Lampung Timur Dibangun, Kasad Proyeksikan Jadi Penggerak Ketahanan Pangan Nasional",
-    "c": "Yonif TP 943 DPC Lampung Timur Dibangun, Kasad Proyeksikan Jadi Penggerak Ketahanan Pangan Nasional Lampungpro",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeldsVUQ4NFR2LWN5cUc0YW84N3VHMi1fWE9DVEtUWnh4M2tDLVV0UDdtaVdqd3NHZENFOEQycFF4QkY4M0hDVWhSSUhCcnFBTmVibGF1dFpQN3lVZ2FLNnljZmJPQWwyYzhiU3V3UkZVd2o1TmlNbHZKWFpGUjJPTlJ3d2FxeVJqT0I5aEhlLU9MTWEtNDMzOUk3VVNzSzNwa1NaUk1uMnE2dG9uUktiS2hQN0tVTUVXMkowb0hyMVFzZTg?oc=5",
-    "t": 1796527457000
-   },
-   {
-    "k": "daerah",
-    "s": "Tribratanews",
-    "j": "Ditlantas Polda Banten Berikan Masker Kepada Warga di Kota Serang",
-    "c": "Ditlantas Polda Banten Berikan Masker Kepada Warga di Kota Serang Tribratanews",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVhYbnhwcnFXTGJBVnU1aXJhaENSZThKN2N2cmtmdkZnR3lxdXBESnBpTkgwWUZBTVdja0RudEVsSVhqN0FpMDdGZUVGTHBscnRBMC1NVEJLVFB5LXN5Rmd1anZGTDFUcVlYTG9LR19YNUc4NWhJZGFRREkyZmZfMXBjYXR3UFo2NTV5LVpJUHJPZ3Y3QzZsYUFwdTU5S0VidVJpMFBRem5pZw?oc=5",
-    "t": 1796512876000
-   },
-   {
-    "k": "daerah",
-    "s": "Kementerian Agama Republik Indonesia",
-    "j": "Sambut Kunjungan Dinas Kesehatan Provinsi Lampung, Murid MTsN 1 Mesuji Persiapkan Penampilan",
-    "c": "Sambut Kunjungan Dinas Kesehatan Provinsi Lampung, Murid MTsN 1 Mesuji Persiapkan Penampilan Kementerian Agama Republik Indonesia",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObTV3ajdRVmtZakV4RnFOV0Q1ZlUtRDBIWXRHVnFEQjUycTdxZmZtWmZvQ2UtZDQzVVhtUWJZMWhESFRvZzFRUXBwYXBqRVR2VFQzaVZPS0VnZWh6UTQ3TmNhazBCODFpRVphS19WZk5BZjJyTWp2UDl2Y2ZmM3ZkMlhZai12SUhwSm5iNmdXYkl4QjNxZjBmWkc3cjBKa3d6eVYydk5OdTV3T3ZLOV9YSTJuNTk1Rzc1RXY4RU5MYW81YW9nN0Rz?oc=5",
-    "t": 1796488149000
-   },
-   {
-    "k": "daerah",
-    "s": "ANTARA News Lampung",
-    "j": "Bandar Lampung raih penghargaan kota sangat inovatif di IGA 2026",
-    "c": "Bandar Lampung raih penghargaan kota sangat inovatif di IGA 2026 ANTARA News Lampung",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPODVFbTNaV2NNVC1FdTNia2xCX0VxdzYzc2FEZGdPQlBsc0FZbGdhZmxkbEZHc0JfVjA0WER5aWtXd3E3dU5PN05WTmtDeWkyWlA4eW82R2FybDdjRDYyTE11R2w3ZWd4dXJIUEhRdFM1V0NVczFLa2VUNnBfSmdwNVo5X0tnMS1CRTE4Ym5aTXBtNUl3X2Y0ajFiQ3Q1VVcxek1EUnpucDYzN0tPVkE?oc=5",
-    "t": 1796484963000
-   },
-   {
-    "k": "daerah",
-    "s": "Tribrata News Banten",
-    "j": "Kapolres Serang Polda Banten Pererat Silaturahmi dengan Tokoh Agama, Kunjungi Dua Pondok Pesantren di Kabupaten Serang",
-    "c": "Kapolres Serang Polda Banten Pererat Silaturahmi dengan Tokoh Agama, Kunjungi Dua Pondok Pesantren di Kabupaten Serang Tribrata News Banten",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcW11QUkxTnlZR2ZfdUJvNDRzclIwRml6VTlJaGlJY1V5SVFSMFhNc2Y0NXF2cng0ZVY5YXJZV19UUllTc0IzS2ZCREU2UkxwM192NDBZcFAxT0NrbXViQjZhSzhmQ2dZMTVKcXZMQlRZLTBIWjZLY253cmFoU1J4UktONVhKMWxOVXNGT05ocmEwcTVPS0hCdEtrZzY4VVJyMU1MelZNZTVKS2xCVU9hVmZvSnVKeWs4aTJiRnRHZUpmSDh6X0JqbVhXNWZya1ZrWnRvRDhaQzRROXpVUFp5dnc4eTlpbm83RldqdHNSdw?oc=5",
-    "t": 1796466144000
-   },
-   {
-    "k": "daerah",
-    "s": "kumparan",
-    "j": "Poster di Akun Medsos Kemenag Pesisir Barat Lampung Tampilkan Sosok Diduga Pemeran Film Dewasa - kumparan.com",
-    "c": "Poster di Akun Medsos Kemenag Pesisir Barat Lampung Tampilkan Sosok Diduga Pemeran Film Dewasa - kumparan.com kumparan",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTVV6cFZZbE5lWW9WZ2F1aDN2NVFoU0ZZZVdneHptVlNEX0pvYWQybmVJLXZGejFOdEJDbmMzNVdTT1h1Y3NfbHlONmhZSnVJTUQ0OGtzblBKbU1zWDNHai1aNkR4d0VrQl82bUUwajQ2dW9sUUZINkZ0NVNyZE41bGZ0M21ZdnBiMFhCNEU4WHlXREN0OHpUWTN3b3J2R3IxWVRaaHpSemU1X3VvRFd4Tlg2NHJ0bEZLbmdwUTlGRXgyTDdRc0FCQ0J3bkQ4clRPMUxrZjBZWdIB3wFBVV95cUxQYk91cDJQalp5WmFhX1dtbThxNTlpd0pkbXJ4QXg2UkpkYnl1ZW1uZVFEN3AyUHNLLW0xUXpoWjkzY3U5aXVzNmNPbWNjVlJRVWdSSDhUTlJZcFFkOTk0MzNweThSeEJqemdVRDRnNE1RV2pReFllSENjakZoQ05FSTVqTFlZLTFFUXZaRWloeWdOS1lvSWV4Qy1lRkRiTFpYdmVXVjdjTnVqTkxrQW9GVzZ4eUcwdmprcmptYk00S2hkS0c0OEg2ZUw4MEJwa3ZFaG96d2pubmJwZm54MHNr?oc=5",
-    "t": 1796452920000
-   },
-   {
-    "k": "daerah",
-    "s": "PPID Kota Serang",
-    "j": "Wali Kota Serang Terima Penghargaan Tokoh Inspiratif Peduli Pendidikan pada Puncak HUT ke-81 PGRI",
-    "c": "Wali Kota Serang Terima Penghargaan Tokoh Inspiratif Peduli Pendidikan pada Puncak HUT ke-81 PGRI PPID Kota Serang",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd1BoNUE3c1lTalB6R1l2U3pHeVRSNFJDSEtMVzJwSjE5MzZGcDl3cVZHUEwxVk5hTU8xRGU2OWFsMkZaUjFub1hvSVZYMHZ2ZmkyTy1XREZFSEk5cVFYeVdYNFJQM19yQmtoa3YyNTlDSTR3VVN6ek02ZkFxekJSVGJOTnotVUczTy1LcWI0TlhpNnBfaVNFVDBVbkRBTTk1UEpseEtsa2QxMzFGQlYzZ2YxVkFYSnpxbFZYUFJiQk94VFNCZWZ0LWh1YllqXzB3Y1hjSA?oc=5",
-    "t": 1796450120000
-   },
-   {
-    "k": "daerah",
-    "s": "Kementerian Agama Republik Indonesia",
-    "j": "Kanwil Kemenag Lampung Tindak Lanjuti Unggahan Konten HAB Ke-81 Kemenag Pesisir Barat",
-    "c": "Kanwil Kemenag Lampung Tindak Lanjuti Unggahan Konten HAB Ke-81 Kemenag Pesisir Barat Kementerian Agama Republik Indonesia",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNakVOSHNjWkxNVFlTcHpwSFVVbmd2VG5JOE5hdmk1QkFnOU9aNEFBSUIwcGpidmlGdURxUFU5ODFPVUV3OFZ3SnJValoxTkxSdE1jQnVLUDVLZTJwcEJmMDNmLWZ0eWJva0ZiLXRrLUNhZU5uU3lwek1ZcmlmZ2oyMkFJc2cyVmhKNTJmbWdpRTVoZnYtX3l0d0RfUHI3NEpGbFktbENuZFh4cExzTUpwd1RfWjdITWhFd0hSNVY1NA?oc=5",
-    "t": 1796446809000
-   },
-   {
-    "k": "daerah",
-    "s": "Lamsel",
-    "j": "Empat Tahun Berturut-turut, Lampung Selatan Pertahankan Predikat Kabupaten Sangat Inovatif",
-    "c": "Empat Tahun Berturut-turut, Lampung Selatan Pertahankan Predikat Kabupaten Sangat Inovatif Lamsel",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRktJVjU2ZTF3Mm5Vcnc1VW5Qc1BuV2lyY0xtdGMwNE9uWXRac1dnZjBQM0VSNk5aY29OWjJlVElfQjN4d0NXMktOTnljRHRBS2U2Y1lmY3BTZW9IMy1xT1pzZ1c0X1BjM3F1dzhROGE5azFMNzhmWEh0eWxXNDFzdVhuZUJTZW4wMTBRdkxvakhHd3V4a2c1R19ENUlqa2h0Wi1NcVE3REhmWHlTTDhjQUphelR6OEF0aEdlNDQybExEXzZVSjVVZlBQb3o3d1Y4OWc?oc=5",
-    "t": 1796438979000
-   },
-   {
-    "k": "daerah",
-    "s": "PPID Kota Serang",
-    "j": "Tinjau Betonisasi Jalan di Kampung Ujung Tebu Cikampak, Wali Kota Serang Apresiasi Dukungan Pemprov Banten",
-    "c": "Tinjau Betonisasi Jalan di Kampung Ujung Tebu Cikampak, Wali Kota Serang Apresiasi Dukungan Pemprov Banten PPID Kota Serang",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOa0xPOHZ2ZEVwdWdzZlFBcVFyaVFXa0ZJRE9PVHBaSnlobVZRQlRDa0owTHNPM3lrdXdEOUc1RmJLZk5aRHBoYmR0ZlkzenppSGRxSkE1WjJUQW9GVzY4eF9XX2FuSW1XeUwzRGk5QWVKUFF6WG5EWEFyZG12Z0s5M2RsRURKZWpsSkc5OFhIaEhzaFZXSGlVbWVaaHc2QjM1UnQtZm5kYW1BWVVRWUduVDl1OENFVGhRX1dyRm1YRFFXbG4tQnNrcGZKd1h3V3BOd1dnN25LUTBZUlVQZ0ww?oc=5",
-    "t": 1796434985000
-   },
-   {
-    "k": "daerah",
-    "s": "ANTARA News Banten",
-    "j": "Becak listrik di Kota Serang ada di Royal Baroe dan Banten Lama",
-    "c": "Becak listrik di Kota Serang ada di Royal Baroe dan Banten Lama ANTARA News Banten",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGZVLXJqTnNldEFfTXNydWJzcjFDWWd1MU1aV2pRbTFaR0tUU1RXcGE1azVvRnBpSFRqNW85NU5VcDBwaXN6cWpxc0I1WmY4RGdXYUZ4WjcydWZaeVNhWDFLU0poaXRRWWdtUjZqZWZNSWtNV2o3aDRQTHpQQnJtVENBVU5nWUFNY0IwM0sxOWRFV0VaMVBCQ21SYlh0Y3NHUlRNVHQ4Qk5DNmvSAbABQVVfeXFMT2FTUi1EU2loQnlFbE13N1BZT2VNc0JGdlAzUGdFeEhkTmsxRWM3ZXN1cmd4UjhhUU9sNC14Q0hpVDFMdEVIRVBoWU9QaDdnbGFyajRmNGRrbDlZNXJQWmhpZ1JQSU1LaEJqU3F5WW5NX2NjVDYyaWdWWkpEa0oyZTdXUjBCNm0tanJ2T3loeng0b0NIZEJYdFIxWEhzQUVMODR4X0xTQjNOVUNFOGw3X2c?oc=5",
-    "t": 1796427023000
-   },
-   {
-    "k": "daerah",
-    "s": "Kompas.com",
-    "j": "35 Tahun Menanti Jalan Diperbaiki, Warga Lampung Tengah Portal Ruas Bandar Sari-Payung Rejo",
-    "c": "35 Tahun Menanti Jalan Diperbaiki, Warga Lampung Tengah Portal Ruas Bandar Sari-Payung Rejo Kompas.com",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQeFgyTU1PbDVTdTBmQWROaDh0Y0hYendETi13U2kwTnFfVW5Dd3dSRVcwSFFyVTR5WU5Ccl9scjlLYW5LM0IyVlJtZWZoUzZJMG1iTDhkUDhzQTdYVVBFLVN2MkJFSF91ZllwOW1CV2RSMXlRaFNVaHpXUmZwZDFaLTVDUmozTzZmNkRNX1hfd25sT3lTam1pUWhPaDNGdGRpNVFaZHVfYUd4RTNCSjlrZEFDaUwwQXBkcHdrNklMMGNUbXUyUUI1bjZONG52cDJad1E?oc=5",
-    "t": 1796381460000
-   },
-   {
-    "k": "daerah",
-    "s": "Persija.id",
-    "j": "PREVIEW BHAYANGKARA LAMPUNG FC VS PERSIJA: LANJUTKAN KEMENANGAN DI PALEMBANG",
-    "c": "PREVIEW BHAYANGKARA LAMPUNG FC VS PERSIJA: LANJUTKAN KEMENANGAN DI PALEMBANG Persija.id",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVFJLMjZKaWp0WVVRV18wY1RWSjRMaEtYU0JBU0VkekJsV2p0SU93cjI1Nm0yRjJuNjdWeHg5bVdUQndjVlQtUlVHaG5pSWN6TGhoSWo3VVZjM3IzSWxlU3ozZGwtSEZ5U01Kb3dwWmVHUC1VdGxsbUQxOUJkd1RNSU5waXhOV2NuejMtNWpxNmRNTno5a25SQ3ZVT2V4S05QYUNzbjd0VDZKMGtkc2c?oc=5",
-    "t": 1796312697000
-   },
-   {
-    "k": "daerah",
-    "s": "PPID Kota Serang",
-    "j": "Pemkot Serang dan Pemprov Banten Percepat Revitalisasi Drainase Jalan Lontar-Kepandean, Antisipasi Genangan Saat Musim Hujanv",
-    "c": "Pemkot Serang dan Pemprov Banten Percepat Revitalisasi Drainase Jalan Lontar-Kepandean, Antisipasi Genangan Saat Musim Hujanv PPID Kota Serang",
-    "f": "",
-    "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONXlla3Zrc09lWWdzclR1dDRGNlg0RDZCTHVtOUM0bzNIaWJkbWx5RWE3QVlISTY1WU9BbmVLU05kTGVLMW1QelJ4U2p6RzBPb0ZxRlU5LUo1TFMtTmlJU3VaanE3QklpTjVmdHQxeTBWd2E1T0VHaDhCUy1ldFNPOGxhdFhQNUxRdUVIQlpZRGhBN2diNjFubm1NM3dXX2NFS2xnTHRZMEhSb19ySHNjT19ZZVJWZ1dhTWZPVlFJYlQ2MEU0LXRHN2NLOGF6c1Z3TTB6ckxuaDRhcmlzV3gzLURtX25WbEZ6MGtORVNJTEVjUjZ4ZGxXUw?oc=5",
-    "t": 1796185277000
-   }
-  ],
   "hiburan": [
    {
     "k": "hiburan",
@@ -1844,12 +1736,12 @@
    },
    {
     "k": "hiburan",
-    "s": "CNN Indonesia",
-    "j": "8 Selebriti yang Terkenal Lewat Video Musik",
-    "c": "8 Selebriti yang Terkenal Lewat Video Musik CNN Indonesia",
+    "s": "Voice of America Indonesia",
+    "j": "Cheverly Amalia Rilis Lagu \"Cage\" Dan Garap Klip Video Musik Spektakuler di Amerika",
+    "c": "Cheverly Amalia Rilis Lagu \"Cage\" Dan Garap Klip Video Musik Spektakuler di Amerika Voice of America Indonesia",
     "f": "",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMldTQ0NpRHQ4R243dzZMVDctcnNSY0JKOWl3Tl9DWHZKbnlYUmRtVEdBMGNRVHlzLU9OblZhRzYzeWNuMlZmNlNBN1B3WXpMZ3NvcW1WcF9mTWp1aEZnZm9iNFF6QkJ5YzRUOFd0MWtXNGg4ZTM5Q3paLUJ5VG9nSUE1SzBlTmc5ZEluYmpDNVJBQXYwbHg5NGt2Sm1EYzdwNG1jWDZKeTg?oc=5",
-    "t": 1432710000000
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTWszMnUyM1NaUFVEYjB1ZU9DdDVTd2JVdnFRNGFRM2tTd1VLSnpiQWY0ZFBTeEpWaG1LcUNjWk81VDRtZzl0X1ZFZWZ4bG13UnZBZ05iQk9UN2J5amNPb245VVZBRzVZZ1NuU3ozbFdRdjZqdGxKUXNPbDk0NDY5UGtRelRHWUtMMDZrb0gzVW9RMC01bVhkd1BpaHFzNTNXVTVYVjBhdkU5bGgtYXFFWmhNMkM5UVd5cDJKeW1nNmd2UdIBxAFBVV95cUxOdWlfMUZuMThZOWFZSWtPMGVBOGJQNkR1ZzgwSHo3LUk2T2FOQzBXbmp6Q2pxQTRDZHlCeGk5YW8xeDBfMHN6V3EzdFRmSG1jZ3Q4Nl9PelF0bDEwZXhxQkxWVHhLUTI1MkhVb3VyWDJDWUFoa0MyOENPZ25kT3JNYXNyMk1XcU9tYjJnZWZJUWdweE13RnN0dXVQblY0X0VZRDF5cHBZemNqelNZNjFndU5iNzBDOUhPZGxMR1kxRWEtaU5n?oc=5",
+    "t": 1510041600000
    }
   ]
  }
